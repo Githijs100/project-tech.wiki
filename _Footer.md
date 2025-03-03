@@ -19,7 +19,11 @@ Het is nuttig voor gebruikers die inspiratie willen opdoen voor speciaalbieren.
 Het project laat de gebruiker verdiepen in zijn hobby en laat hem nieuwe ideeën komen voor speciaal bieren.
 
 #Jobstories
-- Wanneer ik.. Wil ik.. Zodat ik..
+Vince
+- Wanneer ik de app gebruik wil ik.. Zodat ik..
+Thijs
+
+Rafi
 
 ## 🚀 Requirementslist
 - 🔹 Belangrijke feature 1: Account aanmaken
@@ -98,8 +102,6 @@ Uitdagingen:
 Overweldigend aanbod: welke bieren moet je kiezen?
 Hoge prijzen van speciaalbieren.
 Soms beperkte beschikbaarheid van populaire bieren.
-
-#dit is een test voor de branche
 
 
 
