@@ -19,11 +19,11 @@ Het is nuttig voor gebruikers die inspiratie willen opdoen voor speciaalbieren.
 Het project laat de gebruiker verdiepen in zijn hobby en laat hem nieuwe ideeën komen voor speciaal bieren.
 
 #Jobstories
-Vince
+**Vince**
 - Wanneer ik de app gebruik wil ik.. Zodat ik..
-Thijs
+**Thijs**
 
-Rafi
+**Rafi**
 
 ## 🚀 Requirementslist
 - 🔹 Belangrijke feature 1: Account aanmaken
