@@ -20,11 +20,8 @@ Het project laat de gebruiker verdiepen in zijn hobby en laat hem nieuwe ideeën
 
 #Jobstories
 **Vince**
-- Wanneer ik de app gebruik wil ik suggesties voor andere bij passende artikelen voor bij het bier krijgen Zodat ik de smaken kan combineren.
--Wanneer ik de app gebruik wil ik de optie hebben om alcoholpercentage te filteren zodat ik alcoholvrij bier kan vinden.
--Wanneer ik de app gebruik wil ik kunnen filteren op allergenen zodat ik kan zien wat voor mij geschikt is om te drinken.
--Wanneer ik de app gebruik wil ik animaties zien om de gebruikerservaring op te vrolijken.
--Wanneer ik de app gebruik wil ik unieke filters kunnen toepassen om mij te inspiratie te geven voor het vinden van nieuwe biertjes.
+- Wanneer ik de app gebruik wil ik.. Zodat ik..
+
 **Thijs**
 - Wanneer ik acties heb verricht heb in de app, wil ik dat deze worden opgeslagen, zodat ik ze makkelijk kan terugvinden wanneer ik de app opnieuw opstart.
 - Wanneer ik een specifiek biertje wil vinden, wil ik deze makkelijk kunnen vinden, zodat ik niet te lang hoef te zoeken.
