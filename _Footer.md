@@ -48,11 +48,32 @@ Het project laat de gebruiker verdiepen in zijn hobby en laat hem nieuwe ideeën
 - 🔹 Belangrijke feature 9: Opgeslagen bieren
 - 🔹 Belangrijke feature 10: Populaire bieren
 - 🔹 Belangrijke feature 11: Matching borrelplank / snacks bij soort bier
-- 🔹 Belangrijke feature 12: Alcoholvrije speciaalbieren
 - 🔹 Belangrijke feature 13: Algergieën
 - 🔹 Belangrijke feature 14: Animaties
 - 🔹 Belangrijke feature 15: Out of the box filters (Is de fles mooi/logo/plaatje op de fles)
-- 🔹 Belangrijke feature 16: Prijzen en waar te verkrijgen
+- 🔹 Belangrijke feature 16: Prijzen
+
+# MoSCoW
+## Must have
+- Account aanmaken
+- Filters
+- Zoekfunctie
+
+## Should have
+- Whislist
+- Opgeslagen bieren
+- Allergieën
+- Out of the box filters
+- Prijzen
+
+## Nice to have
+- Beschikbaarheid bieren (waar te vinden)
+- Rating
+- Rangebalk (voor alcoholpercentage)
+- Vriendenpagina
+- Snacks bij bieren
+- Animaties
+
 
 
 
