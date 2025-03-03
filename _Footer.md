@@ -19,6 +19,7 @@ Het is nuttig voor gebruikers die inspiratie willen opdoen voor speciaalbieren.
 Het project laat de gebruiker verdiepen in zijn hobby en laat hem nieuwe ideeën komen voor speciaal bieren.
 
 #Jobstories
+
 **Vince**
 -Wanneer ik de app gebruik wil ik suggesties voor andere bij passende artikelen voor bij het bier krijgen Zodat ik de smaken kan combineren.
 -Wanneer ik de app gebruik wil ik de optie hebben om alcoholpercentage te filteren zodat ik alcoholvrij bier kan vinden.
