@@ -22,6 +22,11 @@ Het project laat de gebruiker verdiepen in zijn hobby en laat hem nieuwe ideeën
 **Vince**
 - Wanneer ik de app gebruik wil ik.. Zodat ik..
 **Thijs**
+- Wanneer ik acties heb verricht heb in de app, wil ik dat deze worden opgeslagen, zodat ik ze makkelijk kan terugvinden wanneer ik de app opnieuw opstart.
+- Wanneer ik een specifiek biertje wil vinden, wil ik deze makkelijk kunnen vinden, zodat ik niet te lang hoef te zoeken.
+- Wanneer ik wil weten waar ik een biertje kan halen die ik ben tegengekomen, wil ik weten waar ik deze kan vinden, zodat ik deze kan kopen.
+- Wanneer ik een biertje nog wil proberen, wil ik dat ik deze kan opslaan, zodat ik hem later terug kan vinden.
+- Wanneer ik een biertje lekker of niet lekker vind, wil ik deze kunnen beoordelen, zodat ik voor mezelf weet of ik deze lekker vond of niet. 
 
 **Rafi**
 
