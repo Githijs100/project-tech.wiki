@@ -53,10 +53,10 @@ Het project laat de gebruiker verdiepen in zijn hobby en laat hem nieuwe ideeën
 - 🔹 Belangrijke feature 9: Opgeslagen bieren
 - 🔹 Belangrijke feature 10: Populaire bieren
 - 🔹 Belangrijke feature 11: Matching borrelplank / snacks bij soort bier
-- 🔹 Belangrijke feature 13: Algergieën
-- 🔹 Belangrijke feature 14: Animaties
-- 🔹 Belangrijke feature 15: Out of the box filters (Is de fles mooi/logo/plaatje op de fles)
-- 🔹 Belangrijke feature 16: Prijzen
+- 🔹 Belangrijke feature 12: Algergieën
+- 🔹 Belangrijke feature 13: Animaties
+- 🔹 Belangrijke feature 14: Out of the box filters (Is de fles mooi/logo/plaatje op de fles)
+- 🔹 Belangrijke feature 15: Prijzen
 
 # MoSCoW
 ## Must have
