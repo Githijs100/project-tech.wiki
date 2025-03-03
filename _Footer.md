@@ -9,7 +9,7 @@
 - Films/series
 - Nieuwe hobby's ontdekken
 
-#Idee dat wij gaan uitwerken
+# Idee dat wij gaan uitwerken
 
 # 📌 SpecialNeeds
 Korte beschrijving van je project: Wat doet het en waarom is het nuttig?
