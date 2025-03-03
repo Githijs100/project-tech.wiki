@@ -16,7 +16,7 @@ Korte beschrijving van je project: Wat doet het en waarom is het nuttig?
 
 Het product filtert speciaal bieren op basis van voorkeuren/persoonlijkheid/stemming van de gebruiker. 
 Het is nuttig voor gebruikers die inspiratie willen opdoen voor speciaalbieren.
-Het project laat de gebruiker verdiepen in zijn hobby en laat hem nieuwe ideeën komen voor speciaal bieren.
+Het project laat de gebruiker verdiepen in zijn hobby en laat hem nieuwe ideeën opdoen voor speciaal bieren.
 
 # Jobstories
 
