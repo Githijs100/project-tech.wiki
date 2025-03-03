@@ -73,6 +73,7 @@ Het project laat de gebruiker verdiepen in zijn hobby en laat hem nieuwe ideeën
 - Vriendenpagina
 - Snacks bij bieren
 - Animaties
+- Populaire bieren
 
 
 
