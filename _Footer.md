@@ -35,6 +35,11 @@ Het project laat de gebruiker verdiepen in zijn hobby en laat hem nieuwe ideeën
 - Wanneer ik een biertje lekker of niet lekker vind, wil ik deze kunnen beoordelen, zodat ik voor mezelf weet of ik deze lekker vond of niet. 
 
 **Rafi**
+- Wanneer ik meer informatie over een specifiek biertje wil vinden, wil ik kunnen zoeken, zodat ik hem snel heb gevonden.
+- Wanneer ik alcohol vrij bier wil, wil ik op een rangebalk het alcoholpercentage kunnen veranderen, zodat ik makkelijk een juiste kan vinden.
+- Wanneer ik wil weten wat mijn vrienden doen op de website, wil ik hun toe kunnen voegen en hun profiel bekijken, zodat ik makkelijk kan zien wat voor bieren ze lekker vinden.
+- Wanneer ik een biertje heb opgeslagen, wil ik een pagina hebben met een overzicht van mijn opgeslagen biertjes, zodat ik snel kan terug kijken welke ik lekker vind.
+- Wanneer ik wil weten welk bier op dit moment heel lekker is, wil ik kunnen zien welke heel populair zijn, zodat ik kan zien welke ik moet nemen.
 
 ## 🚀 Requirementslist
 - 🔹 Belangrijke feature 1: Account aanmaken
