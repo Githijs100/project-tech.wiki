@@ -141,6 +141,10 @@ Overweldigend aanbod: welke bieren moet je kiezen?
 Hoge prijzen van speciaalbieren.
 Soms beperkte beschikbaarheid van populaire bieren.
 
+# es linter
+Wij hebben ervoor gekozen de standaard geconfigureerde code standaard te houden. Naarmate we het coderingsproces zullen doorlopen komen we waarschijnlijk irritaties tegen. Dan zullen we de linter aanpassen zodat het beter bij onze werkstijl past. 
+De linter kan worden gerunt door het commando `npm run lint`.
+De automatische fixes kunnen worden toegepast door het commando `lint:fix`
 
 
 
