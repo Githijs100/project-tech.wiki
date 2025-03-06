@@ -146,6 +146,16 @@ Wij hebben ervoor gekozen de standaard geconfigureerde code standaard te houden.
 De linter kan worden gerunt door het commando `npm run lint`.
 De automatische fixes kunnen worden toegepast door het commando `lint:fix`
 
+# Data-beveiliging
+Hierin vertellen wij welke data wij willen verzamelen en welke nodig zijn om te beveiligen.
+- Gebruikersnaam 
+- Naam (beveiligd)
+- E-mailadres (beveiligd)
+- Wachtwoord (beveiligd)
+- Leeftijd 
+- Persoonlijke voorkeuren (beveiligen)
+
+
 
 
 
