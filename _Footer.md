@@ -163,6 +163,8 @@ Hierin vertellen wij welke data wij willen verzamelen en welke nodig zijn om te 
 ![image](https://github.com/user-attachments/assets/d0c767d2-c4c9-496a-a304-6dc1dc24cbe5)
 
 - Vince 
+![image](https://github.com/user-attachments/assets/b2d13749-8780-4431-985b-601c14b5f1ee)
+
 ![Unity Hub](https://github.com/user-attachments/assets/efa781d9-4ed5-4faa-b201-a8733ebb23fe)
 
 
