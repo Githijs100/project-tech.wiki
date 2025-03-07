@@ -155,6 +155,10 @@ Hierin vertellen wij welke data wij willen verzamelen en welke nodig zijn om te 
 - Leeftijd 
 - Persoonlijke voorkeuren (beveiligen)
 
+#Wireflows
+![image](https://github.com/user-attachments/assets/05495052-b527-4f8e-afb3-e3699c141c5f)
+
+
 
 
 
