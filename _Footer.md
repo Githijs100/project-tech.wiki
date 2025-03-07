@@ -156,7 +156,14 @@ Hierin vertellen wij welke data wij willen verzamelen en welke nodig zijn om te 
 - Persoonlijke voorkeuren (beveiligen)
 
 #Wireflows
+- Thijs
 ![image](https://github.com/user-attachments/assets/05495052-b527-4f8e-afb3-e3699c141c5f)
+
+- Rafi
+![image](https://github.com/user-attachments/assets/d0c767d2-c4c9-496a-a304-6dc1dc24cbe5)
+
+- Vince 
+
 
 
 
