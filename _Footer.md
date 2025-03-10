@@ -171,20 +171,23 @@ Nu is de vraag welke stijl wij willen gaan gebruiken. Ook moet er nagedacht word
 
 ![moodboard-project-tech - Frame 1](https://github.com/user-attachments/assets/c5ba717e-e8d9-41da-97a2-bb3978a1fbc9)
 
-🎨 Look & Feel Samenvatting
-1️⃣ Kleuren & Sfeer
+# Look & Feel Samenvatting
+## 1️⃣ Kleuren & Sfeer
 Warme en uitnodigende kleuren, zoals geel, oranje en bruin, gecombineerd met zwart en wit voor contrast.
 Aardse en natuurlijke tinten, passend bij de biercultuur en ambachtelijke uitstraling.
 Gebruik van lichte en donkere achtergronden om content duidelijk te onderscheiden.
-2️⃣ Typografie
+
+## 2️⃣ Typografie
 Grote, duidelijke koppen in een robuust lettertype, wat een ambachtelijke en stoere uitstraling geeft.
 Strakke, moderne sans-serif fonts voor leesbaarheid.
 Contrast tussen dikgedrukte titels en lichtere bodytekst, wat de hiërarchie versterkt.
-3️⃣ Beeldgebruik
+
+## 3️⃣ Beeldgebruik
 Veel productfoto’s, vaak in een gezellige setting (bijvoorbeeld bierpakketten met decoratie).
 Gebruik van houten en rustieke elementen in afbeeldingen, wat een ambachtelijk gevoel geeft.
 Illustraties en iconen die het speels en toegankelijk maken.
-4️⃣ Navigatie & UI-elementen
+
+## 4️⃣ Navigatie & UI-elementen
 Duidelijke knoppen in contrasterende kleuren (bijv. geel voor inloggen, rood voor account aanmaken).
 Hamburgermenu’s voor een minimalistische en gebruiksvriendelijke navigatie.
 Zoekbalk prominent aanwezig, zodat gebruikers snel kunnen vinden wat ze zoeken.
