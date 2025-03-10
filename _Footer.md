@@ -169,7 +169,7 @@ Hierin vertellen wij welke data wij willen verzamelen en welke nodig zijn om te 
 
 Nu is de vraag welke stijl wij willen gaan gebruiken. Ook moet er nagedacht worden over de fonts en kleurgebruik, daarom is hieronder een moodboard samen gesteld om een beter idee van de look & feel van de website te krijgen.
 
-![image](https://github.com/user-attachments/assets/af450ee1-e631-4044-b34f-7e0dda92f61f)
+![image](https://github.com/user-attachments/assets/26925806-edfb-49a7-9b75-d107cb2a2890)
 
 
 
