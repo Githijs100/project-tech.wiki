@@ -165,6 +165,11 @@ Hierin vertellen wij welke data wij willen verzamelen en welke nodig zijn om te 
 - Vince 
 ![Unity Hub](https://github.com/user-attachments/assets/efa781d9-4ed5-4faa-b201-a8733ebb23fe)
 
+# Moodboard
+
+![image](https://github.com/user-attachments/assets/9fe0b754-9398-4036-a5fc-2f034f15caf2)
+
+
 # Look & Feel
 
 Nu is de vraag welke stijl wij willen gaan gebruiken. Ook moet er nagedacht worden over de fonts en kleurgebruik, daarom is hieronder een moodboard samen gesteld om een beter idee van de look & feel van de website te krijgen.
