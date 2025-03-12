@@ -8,4 +8,3 @@ Om te starten zal ik views creëren. Deze keuze maak ik omdat dit makkelijk aan 
 Ik heb deze [video](https://www.youtube.com/watch?v=f3uCSh6LIY0) gebruikt om een navigatie te maken. Omdat het mobile first is is deze in de footer geplaatst, ik moet nog even navragen of dit best practice is. 
 
 #ToDo
-* voeg viewport in html head toe
