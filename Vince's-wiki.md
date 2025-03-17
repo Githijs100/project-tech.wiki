@@ -11,6 +11,7 @@ Ik heb deze [video](https://www.youtube.com/watch?v=f3uCSh6LIY0) gebruikt om een
 
 ## lo-fi prototypes
 Om een feel te krijgen van hoe de app eruit gaat zien en welke features op welke pagina komen heb ik wat lo-fi schermen gemaakt. 
+
 <img width="738" alt="Screenshot 2025-03-17 at 15 42 40" src="https://github.com/user-attachments/assets/577f6d43-5e3e-4617-b977-9d60386d34a1" />
  
 
