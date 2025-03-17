@@ -10,5 +10,15 @@ Ik heb deze [video](https://www.youtube.com/watch?v=f3uCSh6LIY0) gebruikt om een
 # Styleguide
 Om te gaan ontwerpen vanuit lo-fi prototypes had ik een style guide nodig om mijn keuzes in lettertype en kleur te maken. Deze heb ik ontworpen en zal tijdens het ontwerpen hoogstwaarschijnlijk nog geïtereerd worden. 
 
+![image](https://github.com/user-attachments/assets/a4976f2c-1fb7-4208-95e4-38c51abc479b)
+
 # Start van ontwerp
 Nu de stijl duidelijk was kon ik gaan beginnen met het ontwerpen van de home pagina. Het grootste deel van het werk bestaat uit het manipuleren van divs en het correct plaatsen met css. Als ik de css en html rond heb wil ik gaan starten met css.
+
+De eerste itteratie van het home & quiz selectie scherm zien er zo uit:
+
+<img width="379" alt="Screenshot 2025-03-17 at 15 23 17" src="https://github.com/user-attachments/assets/a17f1c3f-6923-42f2-9f67-6d5888517708" />
+
+<img width="378" alt="Screenshot 2025-03-17 at 15 22 10" src="https://github.com/user-attachments/assets/5ca18985-0469-449b-804b-1943b5198abb" />
+
+
