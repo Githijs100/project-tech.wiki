@@ -23,4 +23,13 @@ De eerste itteratie van het home & quiz selectie scherm zien er zo uit:
 
 Ik merk dat ik wat op voorloop met de front-end, wat het lastig maakt de data te visualiseren. Ik zorg gewoon dat de vieuws beschikbaar zijn, zodat wanneer deze dynamische data krijgen van de api van de back-end crew, dit gelijk kan worden weergeven.
 
+## Stijl mooi maken
+Ik deed nu een poging om een eigen stijl toe te passen met eigen kleurenpallet etc, maar dit ziet er niet erg profesioneel uit. Ik ga voor een betere bestaande stijl refereren naar de app Untappd, zodat ik niet opnieuw het wiel hoef uit te vinden.
+
+**Hier zijn wat stijl impressies van untappd.**
+![image](https://github.com/user-attachments/assets/c414e346-6195-4435-a6dd-99c804031f05)
+
+## Planning week 11
+Ik wil de quiz pagina maken met views. Hiervoor zal ik de Vraag dynamisch moeten maken en het formulier van antwoorden.
+
 
