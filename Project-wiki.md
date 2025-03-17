@@ -1,6 +1,6 @@
-Conceptualiseren
+# Conceptualiseren
 
-Brainstorm ideeën
+## Brainstorm ideeën
 Speciaal bieren
 Nieuwe auto vinden
 Date activiteiten
@@ -9,34 +9,39 @@ Games
 Films/series
 Nieuwe hobby's ontdekken
 Idee dat wij gaan uitwerken
+
 📌 SpecialNeeds
 Korte beschrijving van je project: Wat doet het en waarom is het nuttig?
 
 Het product filtert speciaal bieren op basis van voorkeuren/persoonlijkheid/stemming van de gebruiker. Het is nuttig voor gebruikers die inspiratie willen opdoen voor speciaalbieren. Het project laat de gebruiker verdiepen in zijn hobby en laat hem nieuwe ideeën opdoen voor speciaal bieren.
 
-Jobstories
-Vince
+# Jobstories
+
+## Vince
 
 Wanneer ik de app gebruik wil ik suggesties voor andere bij passende artikelen voor bij het bier krijgen Zodat ik de smaken kan combineren.
 Wanneer ik de app gebruik wil ik de optie hebben om alcoholpercentage te filteren zodat ik alcoholvrij bier kan vinden.
 Wanneer ik de app gebruik wil ik kunnen filteren op allergenen zodat ik kan zien wat voor mij geschikt is om te drinken.
 Wanneer ik de app gebruik wil ik animaties zien om de gebruikerservaring op te vrolijken.
 Wanneer ik de app gebruik wil ik unieke filters kunnen toepassen om mij te inspiratie te geven voor het vinden van nieuwe biertjes.
-Thijs
+
+## Thijs
 
 Wanneer ik acties heb verricht heb in de app, wil ik dat deze worden opgeslagen, zodat ik ze makkelijk kan terugvinden wanneer ik de app opnieuw opstart.
 Wanneer ik een specifiek biertje wil vinden, wil ik deze makkelijk kunnen vinden, zodat ik niet te lang hoef te zoeken.
 Wanneer ik wil weten waar ik een biertje kan halen die ik ben tegengekomen, wil ik weten waar ik deze kan vinden, zodat ik deze kan kopen.
 Wanneer ik een biertje nog wil proberen, wil ik dat ik deze kan opslaan, zodat ik hem later terug kan vinden.
 Wanneer ik een biertje lekker of niet lekker vind, wil ik deze kunnen beoordelen, zodat ik voor mezelf weet of ik deze lekker vond of niet.
-Rafi
+
+## Rafi
 
 Wanneer ik meer informatie over een specifiek biertje wil vinden, wil ik kunnen zoeken, zodat ik hem snel heb gevonden.
 Wanneer ik alcohol vrij bier wil, wil ik op een rangebalk het alcoholpercentage kunnen veranderen, zodat ik makkelijk een juiste kan vinden.
 Wanneer ik wil weten wat mijn vrienden doen op de website, wil ik hun toe kunnen voegen en hun profiel bekijken, zodat ik makkelijk kan zien wat voor bieren ze lekker vinden.
 Wanneer ik een biertje heb opgeslagen, wil ik een pagina hebben met een overzicht van mijn opgeslagen biertjes, zodat ik snel kan terug kijken welke ik lekker vind.
 Wanneer ik wil weten welk bier op dit moment heel lekker is, wil ik kunnen zien welke heel populair zijn, zodat ik kan zien welke ik moet nemen.
-🚀 Requirementslist
+
+# 🚀 Requirementslist
 🔹 Belangrijke feature 1: Account aanmaken
 🔹 Belangrijke feature 2: Filters
 🔹 Belangrijke feature 3: Beschikbaarheid bieren (waar te vinden)
@@ -52,7 +57,9 @@ Wanneer ik wil weten welk bier op dit moment heel lekker is, wil ik kunnen zien 
 🔹 Belangrijke feature 13: Animaties
 🔹 Belangrijke feature 14: Out of the box filters (Is de fles mooi/logo/plaatje op de fles)
 🔹 Belangrijke feature 15: Prijzen
-MoSCoW
+
+# MoSCoW
+
 Must have
 Account aanmaken
 Filters
@@ -71,15 +78,16 @@ Vriendenpagina
 Snacks bij bieren
 Animaties
 Populaire bieren
-📦 Installatie
+
+## 📦 Installatie
 Clone de repository: https://github.com/Githijs100/project-tech.git
 #Groepsnaam SpecialNeeds
 
-#Contact & team 👥 Teamleden:
+## Contact & team 👥 Teamleden:
 
 Naam 1: Rafi IJssel Naam 2: Vince van Schagen Naam 3: Thijs Krook Naam 4: 📧 Contact: [rafi.ijssel@hva.nl](mailto:rafi.ijssel@hva.nl) [vincevanschagen@gmail.com](mailto:vincevanschagen@gmail.com) [Thijs.krook1@gmail.com](mailto:Thijs.krook1@gmail.com)
 
-#Doelgroep
+# Doelgroep
 
 De doelgroep voor speciaalbieren bestaat vaak uit liefhebbers van ambachtelijk gebrouwen bier, mensen die op zoek zijn naar unieke smaken en ervaringen. Hieronder een analyse van deze doelgroep:
 
@@ -93,10 +101,12 @@ Wensen en uitdagingen Wensen: Toegang tot bijzondere en exclusieve bieren. Gebru
 
 Overweldigend aanbod: welke bieren moet je kiezen? Hoge prijzen van speciaalbieren. Soms beperkte beschikbaarheid van populaire bieren.
 
-es linter
+# es linter
+
 Wij hebben ervoor gekozen de standaard geconfigureerde code standaard te houden. Naarmate we het coderingsproces zullen doorlopen komen we waarschijnlijk irritaties tegen. Dan zullen we de linter aanpassen zodat het beter bij onze werkstijl past. De linter kan worden gerunt door het commando npm run lint. De automatische fixes kunnen worden toegepast door het commando lint:fix
 
-Data-beveiliging
+# Data-beveiliging
+
 Hierin vertellen wij welke data wij willen verzamelen en welke nodig zijn om te beveiligen.
 
 Gebruikersnaam
@@ -116,12 +126,12 @@ Vince Unity Hub
 Moodboard
 image
 
-Look & Feel
+# Look & Feel
 Nu is de vraag welke stijl wij willen gaan gebruiken. Ook moet er nagedacht worden over de fonts en kleurgebruik, daarom is hieronder een moodboard samen gesteld om een beter idee van de look & feel van de website te krijgen.
 
 moodboard-project-tech - Frame 1
 
-Look & Feel Samenvatting
+# Look & Feel Samenvatting
 1️⃣ Kleuren & Sfeer
 Warme en uitnodigende kleuren, zoals geel, oranje en bruin, gecombineerd met zwart en wit voor contrast. Aardse en natuurlijke tinten, passend bij de biercultuur en ambachtelijke uitstraling. Gebruik van lichte en donkere achtergronden om content duidelijk te onderscheiden.
 
