@@ -7,7 +7,15 @@ We zijn er enigszins over uit hoe de app er uit gaat zien. Dit betekend dat ik k
 Om te starten zal ik views creëren. Deze keuze maak ik omdat dit makkelijk aan te passen valt mochten er nieuwe keuzes gemaakt worden in styling etc. 
 Ik heb deze [video](https://www.youtube.com/watch?v=f3uCSh6LIY0) gebruikt om een navigatie te maken. Omdat het mobile first is is deze in de footer geplaatst, ik moet nog even navragen of dit best practice is. 
 
-# Styleguide
+# Week 11
+
+## lo-fi prototypes
+Om een feel te krijgen van hoe de app eruit gaat zien en welke features op welke pagina komen heb ik wat lo-fi schermen gemaakt. 
+<img width="738" alt="Screenshot 2025-03-17 at 15 42 40" src="https://github.com/user-attachments/assets/577f6d43-5e3e-4617-b977-9d60386d34a1" />
+ 
+
+
+## Styleguide
 Om te gaan ontwerpen vanuit lo-fi prototypes had ik een style guide nodig om mijn keuzes in lettertype en kleur te maken. Deze heb ik ontworpen en zal tijdens het ontwerpen hoogstwaarschijnlijk nog geïtereerd worden. 
 
 ![image](https://github.com/user-attachments/assets/a4976f2c-1fb7-4208-95e4-38c51abc479b)
@@ -21,6 +29,7 @@ De eerste itteratie van het home & quiz selectie scherm zien er zo uit:
 
 <img width="378" alt="Screenshot 2025-03-17 at 15 22 10" src="https://github.com/user-attachments/assets/5ca18985-0469-449b-804b-1943b5198abb" />
 
+# week 12 
 Ik merk dat ik wat op voorloop met de front-end, wat het lastig maakt de data te visualiseren. Ik zorg gewoon dat de vieuws beschikbaar zijn, zodat wanneer deze dynamische data krijgen van de api van de back-end crew, dit gelijk kan worden weergeven.
 
 ## Stijl mooi maken
