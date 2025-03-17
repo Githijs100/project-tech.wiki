@@ -21,4 +21,6 @@ De eerste itteratie van het home & quiz selectie scherm zien er zo uit:
 
 <img width="378" alt="Screenshot 2025-03-17 at 15 22 10" src="https://github.com/user-attachments/assets/5ca18985-0469-449b-804b-1943b5198abb" />
 
+Ik merk dat ik wat op voorloop met de front-end, wat het lastig maakt de data te visualiseren. Ik zorg gewoon dat de vieuws beschikbaar zijn, zodat wanneer deze dynamische data krijgen van de api van de back-end crew, dit gelijk kan worden weergeven.
+
 
