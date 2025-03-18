@@ -41,9 +41,8 @@ Ik deed nu een poging om een eigen stijl toe te passen met eigen kleurenpallet e
 ## Planning week 12
 Ik wil de quiz pagina maken met views. Hiervoor zal ik de Vraag dynamisch moeten maken en het formulier van antwoorden.
 
-### gebleven na les maandag;
--app mooier maken, minimalistisch
--voeg verschillende kleine bierjtes te als achtergrond bij de quiz
+## Style update
+Ik heb besloten te gaan voor een meer minimalistisch pallet, wat vooral grijs en wit gebruikt.
 
 
 
