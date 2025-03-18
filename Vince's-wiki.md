@@ -43,6 +43,8 @@ Ik wil de quiz pagina maken met views. Hiervoor zal ik de Vraag dynamisch moeten
 
 ## Style update
 Ik heb besloten te gaan voor een meer minimalistisch pallet, wat vooral grijs en wit gebruikt.
+![Frame 2](https://github.com/user-attachments/assets/e50875e6-8939-4461-85ea-4a8662e86a95)
 
+Daarnaast heb ik met een css trucje de footer weten laten hoveren boven de main content, wat het een speelse look geeft
 
 
