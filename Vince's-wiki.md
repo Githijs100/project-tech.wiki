@@ -50,5 +50,9 @@ Ik heb besloten te gaan voor een meer minimalistisch pallet, wat vooral grijs en
 Ik heb dmv <a> tags van de afbeeldingen in de footer links gemaakt met de bijhoorde ejs locaties. Daarnaast heb ik met een css trucje de footer weten laten hoveren boven de main content, wat het een speelse look geeft
 <img width="378" alt="Screenshot 2025-03-19 at 11 39 44" src="https://github.com/user-attachments/assets/936f7da7-0501-4f9f-8ffa-8e57a322e9c6" />
 
+## Profiel pagina
+In de profiel pagina komt het werk van de backenders te staan; het formulier wat een gebruiker naar de database aanmaakt. Voor de styling hiervoor ga ik wat inspiratie opdoen van een aantal willekeurige apps. 
+**Hieronder zal ik de screenshots neerzetten.**
+
 
 
