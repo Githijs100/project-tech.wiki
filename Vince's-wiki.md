@@ -56,8 +56,9 @@ In de profiel pagina komt het werk van de backenders te staan; het formulier wat
 
 ![Profiel inspiratie](https://github.com/user-attachments/assets/1e203c2d-61ea-4a73-90be-49a56fd2eef1)
 
-### lo-fi wireframe profiel pagina
-![Home](https://github.com/user-attachments/assets/3987bb71-86b5-44ab-bc24-ee642c72daa3)
+### lo-fi wireframe & eindresultaat in code profiel pagina
+![Frame 3](https://github.com/user-attachments/assets/4b048636-9654-4e3f-a2e1-2d493b588250)
+
 
 
 
