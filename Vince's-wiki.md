@@ -54,5 +54,11 @@ Ik heb dmv <a> tags van de afbeeldingen in de footer links gemaakt met de bijhoo
 In de profiel pagina komt het werk van de backenders te staan; het formulier wat een gebruiker naar de database aanmaakt. Voor de styling hiervoor ga ik wat inspiratie opdoen van een aantal willekeurige apps. 
 **Hieronder zal ik de screenshots neerzetten.**
 
+![Profiel inspiratie](https://github.com/user-attachments/assets/1e203c2d-61ea-4a73-90be-49a56fd2eef1)
+
+### lo-fi wireframe profiel pagina
+![Home](https://github.com/user-attachments/assets/3987bb71-86b5-44ab-bc24-ee642c72daa3)
+
+
 
 
