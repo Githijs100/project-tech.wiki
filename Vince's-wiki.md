@@ -73,6 +73,8 @@ Ik vroeg om wat tussentijdse feedback van Berry. De aandachtspunten die ik kreeg
 
 Op basis van deze feedback heb ik besloten een tweede iteratie te maken van mijn styleguide en op basis daarvan mijn css aan te passen.
 
+Bier labels als inspiratie
+![image](https://github.com/user-attachments/assets/29c88c53-1852-41c9-ba3b-2601c44cd2bc)
 
 
 
