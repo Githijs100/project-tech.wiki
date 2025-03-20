@@ -61,6 +61,18 @@ In de profiel pagina komt het werk van de backenders te staan; het formulier wat
 
 ### Verandering quiz pagina
 
+## Feedback van Berry
+Ik vroeg om wat tussentijdse feedback van Berry. De aandachtspunten die ik kreeg gingen om styling;
+
+**feedback:**
+-Grijs veranderen in wit
+-buttons kleurveranderen
+-achtergrond plaatje te chaotisch
+-Kijk naar speciaalbier als inspo
+-Maak visuele hierachie sterk
+
+Op basis van deze feedback heb ik besloten een tweede iteratie te maken van mijn styleguide en op basis daarvan mijn css aan te passen.
+
 
 
 
