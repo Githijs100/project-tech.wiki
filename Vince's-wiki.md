@@ -81,12 +81,25 @@ Bier labels als inspiratie
 ![image](https://github.com/user-attachments/assets/d7c156d1-67f0-4428-a162-4cc1173144dd)
 
 ## Feedbackvragen; 
+### 1
 -Is dit scherm een verbetering ten opzichte van het vorige ontwerp?
+![image](https://github.com/user-attachments/assets/baccab8b-2152-4412-8e94-f40b161ec1c9)
+
+### 2
 -Bepaalde delen van de css zijn gegenereerd. Deze gegenereerde code maakt veel gebruik van classes. Wordt er nog afgerekend op het gebruiken van specifieke css selectoren? Voorbeeld: 
 **Mijn code**
-.quiz div:first-child div:last-child button
+`.quiz .answer-option{`
+    `background-color: rgb(226, 226, 226);`
+    `margin-bottom: 1rem;`
+    `border-radius: 10px;`
+`}`
 
-**gegeneerde code **
-.quiz .answer-option
+`.quiz div:first-child div:last-child button{`
+    `background-color: white;`
+`}`
+
+### 3
+-Wat is in dit geval meer waard; een interessant lettertype of een goed leesbaar lettertype?
+
 
 
