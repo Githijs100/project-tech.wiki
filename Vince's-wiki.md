@@ -104,3 +104,10 @@ Op basis van deze feedback heb ik besloten een tweede iteratie te maken van mijn
 -De views voor de quiz beschikbaar maken
 -Een logo maken
 -Definitieve keuzes maken in stijl, en de drie hoofd pagina's maken
+-Keuze maken over de look van de navigatie
+
+## Navigatie stijlkeuzes 
+Na aanleiding van gekregen feedback ben ik opnieuw gaan kijken naar het design van de navigatie in de footer. 
+**Iteraties**
+![image](https://github.com/user-attachments/assets/8268bd06-5055-4265-acff-ce0e6e9cddff)
+Na overleg met mijn team besloot ik te gaan voor het middelste ontwerp. Dit vonden we visueel het sterkste er uit zien qua contrast en helderheid van functie.
