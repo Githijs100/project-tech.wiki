@@ -21,3 +21,4 @@ Voordat we gingen programmeren wilde we eerst een ruwe schets hebben van hoe het
 Ik ben deze week vol aan de slag gegaan met de api. Dit bleek uiteindelijk nog best wel een uitdaging te zijn. Ik heb er voor gezorgd dat de zoekbalk interactief werd. Nu als je daar een biertje in opzoekt zou je op het scherm dat biertje moeten zien verschijnen. Dat doet die alleen nog niet. Ik weet wel dat die het doet, want hij laat in de terminal wel alle gegevens zien, alleen niet op het frond-end vlak.
 
 <img width="375" alt="Scherm­afbeelding 2025-03-24 om 13 15 10" src="https://github.com/user-attachments/assets/9bb53830-6918-43d9-a992-1ebb7288134a" />
+<img width="530" alt="Scherm­afbeelding 2025-03-24 om 13 41 40" src="https://github.com/user-attachments/assets/bcebff72-26fe-476a-adf5-1c54a6e0ccc6" />
