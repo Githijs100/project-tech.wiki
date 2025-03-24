@@ -76,9 +76,17 @@ Op basis van deze feedback heb ik besloten een tweede iteratie te maken van mijn
 Bier labels als inspiratie
 ![image](https://github.com/user-attachments/assets/29c88c53-1852-41c9-ba3b-2601c44cd2bc)
 
+
+## Schermvoorstel
 ![image](https://github.com/user-attachments/assets/d7c156d1-67f0-4428-a162-4cc1173144dd)
 
+## Feedbackvragen; 
+-Is dit scherm een verbetering ten opzichte van het vorige ontwerp?
+-Bepaalde delen van de css zijn gegenereerd. Deze gegenereerde code maakt veel gebruik van classes. Wordt er nog afgerekend op het gebruiken van specifieke css selectoren? Voorbeeld: 
+**Mijn code**
+.quiz div:first-child div:last-child button
 
-
+**gegeneerde code **
+.quiz .answer-option
 
 
