@@ -75,6 +75,8 @@ Op basis van deze feedback heb ik besloten een tweede iteratie te maken van mijn
 
 ### Bier labels als inspiratie
 ![image](https://github.com/user-attachments/assets/f52af94b-a3d9-4d00-8559-6c1809676b88)
+
+# Week 13
 ## Feedbackvragen; 
 ### 1
 -Is dit scherm een verbetering ten opzichte van het vorige ontwerp?
@@ -97,5 +99,3 @@ Op basis van deze feedback heb ik besloten een tweede iteratie te maken van mijn
 ### 3
 -Wat is in dit geval meer waard; een interessant lettertype of een goed leesbaar lettertype?
 ![image](https://github.com/user-attachments/assets/3144a1d7-ac26-4793-8617-f909bb01730c)
-
-
