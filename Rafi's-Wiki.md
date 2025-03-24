@@ -27,5 +27,8 @@ Zoals je kan zien laat die wel alle data zien in de terminal
 
 Een ander probleem waar ik achter kwam bij het testen is dat bij de gratis versie van onze api er een limiet zit aan de api key. Dit was alleen op te lossen door een andere key te gebruiken
 
+## Feedback
+Er was voor deze week niet heel veel feedback. We hadden als 
+
 
 # Week 7
