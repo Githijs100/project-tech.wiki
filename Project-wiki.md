@@ -143,3 +143,307 @@ Veel productfoto’s, vaak in een gezellige setting (bijvoorbeeld bierpakketten 
 
 4️⃣ Navigatie & UI-elementen
 Duidelijke knoppen in contrasterende kleuren (bijv. geel voor inloggen, rood voor account aanmaken). Hamburgermenu’s voor een minimalistische en gebruiksvriendelijke navigatie. Zoekbalk prominent aanwezig, zodat gebruikers snel kunnen vinden wat ze zoeken.
+
+# API bieren in categorieën
+
+## Blonde Ale
+(405) Brewing Lime Lite Blonde Ale
+
+(405) Brewing Nite Lite Blonde Ale
+
+105 West Brewing Company Blueberry Blonde Ale
+
+11 Below 7 Iron Blonde
+
+14 Cannons Recreational Use Blonde Ale
+
+## Pilsner
+(405) Brewing PILS Pilsner-style Ale
+
+(405) Brewing That's a Wrap Pilsner-style Ale
+
+10 Barrel Brewing Co Pilsner
+
+10 Barrel Brewing Co Out Of Office Hoppy Pilsner
+
+14 Cannons Patient Pilsner
+
+18Th Ward Brewing Tricycle Path Italian Style Pilsner
+
+1623 Brewing Pilsner
+
+## IPA (India Pale Ale)
+(512) YEAH IPA
+
+(512) IPA
+
+(512) Juicy IPA
+
+(512) Smash Mosaic IPA
+
+#21 IPA Hoops
+
+077-07871 Mosaic IPA
+
+07701 Carton Brewing Company IPA
+
+07750 Nelson IPA
+
+10 Barrel Blood Runs Cold IPA
+
+10 Barrel Brewing Co. Joe IPA
+
+10 Barrel Brewing Co. Pearl IPA
+
+10 Barrel Brewing Co. Rock Hop Cold IPA
+
+10 Barrel Brewing DUB Imperial IPA
+
+10 Barrel Brewing Snake Run Imperial IPA
+
+10 Barrel Profuse Juice Hazy IPA
+
+10 Barrel Profuse Juice IPA
+
+101 North Heroine IPA
+
+105 West Brewing Citra & Chinook IPA
+
+105 West Brewing Hopped And Loaded IPA
+
+105 West Brewing Rocky Mountain Juice NEIPA
+
+105 West Brewing Send It! Grapefruit IPA
+
+105 West Brewing Stratosphere Hazy IPA
+
+105 West Rocky Mountain Juice IPA
+
+105 West Stratosphere IPA
+
+105 West Tangerine Speedo IPA
+
+11 Below Brewing Hipster Sauce IPA
+
+12 Gates Brewing Company West Coast Style IPA
+
+12 West Brewing CIRRUS HAZE IPA
+
+12 West Brewing FRONTSIDE IPA
+
+12 West Brewing SUPER BEAKER IPA
+
+14 Cannons Keep the Coast Clear Third Anniversary IPA
+
+14 Cannons One Cannon IPA
+
+14 Cannons One Cannon With Zamba IPA
+
+14th Star Follow Me IPA
+
+1623 Brewing Gnarly Burg IPA
+
+1623 Brewing IPA
+
+1623 Brewing Yellow Brix Road IPA
+
+18th St Here Comes The Reaper IPA
+
+18th Street Cascade Express IPA
+
+18th Street Cone Crusher IPA
+
+18th Street Devil In A Blue Dress IPA
+
+18th Street Psychedelic Lines IPA
+
+18th Street Rubicon IPA
+
+18th Street Sex And Candy IPA
+
+18th Street True Rumors DDH IPA
+
+18th Ward Brewing Future Memory Session IPA
+
+18th ward brewing West east Williamsburg West coast IPA
+
+21st Amendment 21st Anniversary IPA
+
+21st Amendment Back in Black IPA
+
+21st Amendment Blah Blah Blah
+
+21st Amendment Brew Free Or Die IPA
+
+21st Amendment SOMA Hazy IPA
+
+21st Amendment Tasty IPA
+
+Double IPA (DIPA)
+077xx East Coast Double IPA
+
+10 Barrel Brewing All Ways Down DIPA
+
+10 Barrel Brewing Co. Hop Project IPA Variety Pack
+
+10 Barrel Dub Mosaic Bomber DIPA
+
+10 Barrel Hop Project
+
+101 North HIgh Gravity Double IPA
+
+105 West Brewing Jelly the Elder IIPA
+
+105 West Brewing Jelly the Elder IIPA
+
+11 Below Brewing Citra Time NEIPA
+
+12th Star Brewing B-72 DIPA
+
+14 Cannons Point Dume DIPA
+
+14 Cannons Wreck Yo Ship Triple IPA
+
+14er Brewing Double Mt Massive IPA
+
+18th Street Brewery Nubian Overlord DIPA
+
+18th Street Brewery Rise Of Angels
+
+18th Street Moonwalk IIPA
+
+18th Street Nickel DDH Double IPA
+
+18th Street Sinister Double IPA
+
+18th Street Undercrown Double IPA
+
+18th Street Zero Discipline Double IPA
+
+21st Amendment Close Encounters Of A Hop Kind DIPA
+
+21st Amendment Tasty Double Hazy IPA
+
+## Stout
+11 Below Big Mistake Stout
+
+11 Below Negative Space Chocolate Milk Stout
+
+105 West Brewing Bear Chested Russian Imperial Stout
+
+10 Barrel Pray For Pow Stout
+
+14Er Chocolate Peanut Butter Cookie Stout
+
+1623 Brewing Dry Irish Stout
+
+1623 Brewing Co Lil Sips Imperial Stout
+
+18Th Street Sea Of Hell Imperial Stout
+
+## Brown Ale
+(512) NutBrown English Brown Ale
+
+2 X4 Old Boy Brown Ale Recy
+
+105 West Brewing Squirrel Nut Sipper Brown Ale
+
+## Saison
+105 West Apricot Saison
+
+105 West Brewing Farmhouse Saison
+
+105 West Farmhouse Ale
+
+12 Bridges Ciderworks Pom
+
+14er Brewing Rocky Mountain Saison
+
+1623 Brewery And Brewery Fire Saison
+
+18th Street Brewery Chloe Saison
+
+21st Amendment Sneak Attack Saison
+
+## Sour Ale
+10 Barrel Brewing Co Cucumber Sour Crush
+
+10 Barrel Brewing Co Raspberry Sour Crush
+
+10 Barrel Brewing Co Smash Passionfruit Sour
+
+10 Barrel Brewing Co Strawberry Sour Crush
+
+10 Barrel Guava Crush Sour Ale
+
+10 Barrel Rose Bois Grand Cru
+
+10 Barrel Softcore Hard Cider
+
+105 West Black Beary Sour
+
+105 West Black Beary Sour Ale
+
+105 West Blackberry Sourblackberry Sour Ale
+
+105 West Blood Orange Gose
+
+105 West Blood Orange Gose Sour
+
+12 Bridge Ciderworks Fremont Gingerella Pear Hard Cider
+
+14Th Star Brewing Raspberry Vermonter Weiss
+
+14Er Sour Bells Tropical Ale
+
+## Lager
+105 West Brewing What The Helles Lager
+
+105 West Dirty Logger Lager
+
+105 West Dirty Logger Marzen
+
+105 West Longitude Lager
+
+105 West Mexican Lager
+
+105 West Oktoberfest
+
+14 Cannons Catorce Mexican Lager
+
+1623 Brewery Talusman Lager
+
+18Th Street Best Patio Pils
+
+21St Amendment El Sully Lager
+
+## Hard Cider
+2 Fools Cider Pinehopple Hard Cider
+
+2 Fools Dry Cider
+
+2 Fools Pinehopple Cider
+
+2 Fools Rose Cider
+
+2 Towns Cherry Sublime Cider
+
+2 Towns Hard Cider Variety Pack
+
+2 Towns Tropical Mayhem Cider
+
+101 Cider Black Dog
+
+101 Cider House Gunpowder Guava Cider
+
+101 Cider House Hipster Brunch
+
+1911 Blueberry Hard Cider
+
+1911 Candy Corn Hard Cider
+
+1911 Raspberry Hard Cider
+
+1911 Rose Hard Cider
+
+1911 Tropical Hard Cider
