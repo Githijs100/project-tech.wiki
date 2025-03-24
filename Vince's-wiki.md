@@ -76,6 +76,9 @@ Op basis van deze feedback heb ik besloten een tweede iteratie te maken van mijn
 Bier labels als inspiratie
 ![image](https://github.com/user-attachments/assets/29c88c53-1852-41c9-ba3b-2601c44cd2bc)
 
+![image](https://github.com/user-attachments/assets/d7c156d1-67f0-4428-a162-4cc1173144dd)
+
+
 
 
 
