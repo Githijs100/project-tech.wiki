@@ -58,9 +58,7 @@ In de profiel pagina komt het werk van de backenders te staan; het formulier wat
 ### lo-fi wireframe & eindresultaat in code profiel pagina
 ![Frame 3](https://github.com/user-attachments/assets/4b048636-9654-4e3f-a2e1-2d493b588250)
 
-### Verandering quiz pagina
-
-## Feedback van Berry
+## Tussentijdse feedback
 Ik vroeg om wat tussentijdse feedback van Berry. De aandachtspunten die ik kreeg gingen om styling;
 
 **feedback:**
