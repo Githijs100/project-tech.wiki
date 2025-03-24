@@ -76,10 +76,6 @@ Op basis van deze feedback heb ik besloten een tweede iteratie te maken van mijn
 Bier labels als inspiratie
 ![image](https://github.com/user-attachments/assets/29c88c53-1852-41c9-ba3b-2601c44cd2bc)
 
-
-## Schermvoorstel
-![image](https://github.com/user-attachments/assets/d7c156d1-67f0-4428-a162-4cc1173144dd)
-
 ## Feedbackvragen; 
 ### 1
 -Is dit scherm een verbetering ten opzichte van het vorige ontwerp?
@@ -101,6 +97,6 @@ Bier labels als inspiratie
 
 ### 3
 -Wat is in dit geval meer waard; een interessant lettertype of een goed leesbaar lettertype?
-
+![image](https://github.com/user-attachments/assets/3144a1d7-ac26-4793-8617-f909bb01730c)
 
 
