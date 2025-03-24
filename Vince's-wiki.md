@@ -88,11 +88,11 @@ Bier labels als inspiratie
 ### 2
 -Bepaalde delen van de css zijn gegenereerd. Deze gegenereerde code maakt veel gebruik van classes. Wordt er nog afgerekend op het gebruiken van specifieke css selectoren? Voorbeeld: 
 ### Mijn code
-`.quiz .answer-option{`
-    `background-color: rgb(226, 226, 226);`
-    `margin-bottom: 1rem;`
-    `border-radius: 10px;`
-`}`
+`.quiz .answer-option{
+    background-color: rgb(226, 226, 226);
+    margin-bottom: 1rem;
+    border-radius: 10px;
+}`
 
 ### Gegeneerde code
 `.quiz div:first-child div:last-child button{`
