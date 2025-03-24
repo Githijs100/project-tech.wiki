@@ -30,7 +30,6 @@ De eerste itteratie van het home & quiz selectie scherm zien er zo uit:
 <img width="378" alt="Screenshot 2025-03-17 at 15 22 10" src="https://github.com/user-attachments/assets/5ca18985-0469-449b-804b-1943b5198abb" />
 
 # week 12
-Ik merk dat ik wat op voorloop met de front-end, wat het lastig maakt de data te visualiseren. Ik zorg gewoon dat de vieuws beschikbaar zijn, zodat wanneer deze dynamische data krijgen van de api van de back-end crew, dit gelijk kan worden weergeven.
 
 ## Stijl mooi maken
 Ik deed nu een poging om een eigen stijl toe te passen met eigen kleurenpallet etc, maar dit ziet er niet erg profesioneel uit. Ik ga voor een betere bestaande stijl refereren naar de app Untappd, zodat ik niet opnieuw het wiel hoef uit te vinden.
@@ -101,3 +100,6 @@ Op basis van deze feedback heb ik besloten een tweede iteratie te maken van mijn
 ![image](https://github.com/user-attachments/assets/3144a1d7-ac26-4793-8617-f909bb01730c)
 
 ### Planning week 13
+-De views voor de quiz beschikbaar maken
+-Een logo maken
+-Definitieve keuzes maken in stijl.
