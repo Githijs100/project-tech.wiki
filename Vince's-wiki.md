@@ -99,3 +99,5 @@ Op basis van deze feedback heb ik besloten een tweede iteratie te maken van mijn
 ### 3
 -Wat is in dit geval meer waard; een interessant lettertype of een goed leesbaar lettertype?
 ![image](https://github.com/user-attachments/assets/3144a1d7-ac26-4793-8617-f909bb01730c)
+
+### Planning week 13
