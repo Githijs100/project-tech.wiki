@@ -98,6 +98,10 @@ Op basis van deze feedback heb ik besloten een tweede iteratie te maken van mijn
 ![image](https://github.com/user-attachments/assets/bdb39970-d80c-46a8-9e27-565557d3842a)
 
 ### Planning week 13
+
+### ontvangen feedback
+-Het scherm ziet er een stuk proffesioneler uit. De footer was nog een onderwerp van debat dus daar ga ik wat variaties voor maken. Qua lettertype viel het meest rechter voorbeeld het beste in de smaak, vanuit een hierachisch perfectief.
+
 -De views voor de quiz beschikbaar maken
 -Een logo maken
 -Definitieve keuzes maken in stijl.
