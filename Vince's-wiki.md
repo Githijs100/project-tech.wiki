@@ -74,8 +74,7 @@ Ik vroeg om wat tussentijdse feedback van Berry. De aandachtspunten die ik kreeg
 Op basis van deze feedback heb ik besloten een tweede iteratie te maken van mijn styleguide en op basis daarvan mijn css aan te passen.
 
 Bier labels als inspiratie
-![image](https://github.com/user-attachments/assets/29c88c53-1852-41c9-ba3b-2601c44cd2bc)
-
+![image](https://github.com/user-attachments/assets/f52af94b-a3d9-4d00-8559-6c1809676b88)
 ## Feedbackvragen; 
 ### 1
 -Is dit scherm een verbetering ten opzichte van het vorige ontwerp?
