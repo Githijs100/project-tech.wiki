@@ -12,3 +12,6 @@ Nu gaan we echt aan het project beginnen en het eerste wat ik ging doen was de j
 ## Lo-Fi schermen maken
 Voordat we gingen programmeren wilde we eerst een ruwe schets hebben van hoe het er uit zou kunnen komen te zien. Iedereen heeft een eigen versie gemaakt. Hieronder de mijne:
 
+# Week 6
+## API verwerken in de app
+Ik ben deze week vol aan de slag gegaan met de api. Dit bleek uiteindelijk nog best wel een uitdaging te zijn. Ik heb er voor gezorgd dat de zoekbalk interactief werd. Nu als je daar een biertje in opzoekt zou je op het scherm dat biertje moeten zien verschijnen. Dat doet die alleen nog niet. Ik weet wel dat die het doet, want hij laat in de terminal wel alle gegevens zien, alleen niet op het frond-end vlak.
