@@ -111,3 +111,9 @@ Na aanleiding van gekregen feedback ben ik opnieuw gaan kijken naar het design v
 **Iteraties**
 ![image](https://github.com/user-attachments/assets/8268bd06-5055-4265-acff-ce0e6e9cddff)
 Na overleg met mijn team besloot ik te gaan voor het middelste ontwerp. Dit vonden we visueel het sterkste er uit zien qua contrast en helderheid van functie.
+
+## quiz views
+Mijn team wou graag aan de slag met de quiz views, dus is het voor mij prioriteit om aan de slag te gaan met deze schermen zodat zij ervoor kunnen zorgen dat de schermen dynamisch zijn. 
+
+Het blijkt dat het best moeilijk is een dynamisch formulier op de frontend klaar te zetten zonder hiervoor backend werk te doen. Dus ga ik in mongoDB een array voor de vragen maken.
+
