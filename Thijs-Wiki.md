@@ -22,3 +22,10 @@ De nieuwe gebruiker wordt opgeslagen in de MongoDB-database via Mongoose.
 Bij succes wordt een bevestigingsbericht gestuurd naar de gebruiker. Bij een fout wordt er een foutmelding geretourneerd.
 Samenvattend:
 Deze backend-registratiefunctie zorgt ervoor dat gebruikers veilig kunnen worden geregistreerd met hun gegevens, waarbij de verbinding met de MongoDB-database via Mongoose wordt gelegd, gebruikers worden beheerd via een model (user.js), en wachtwoorden veilig worden opgeslagen door ze te hashen met bcrypt.
+
+## Via res.redirect('/profiel'); wordt de gebruiker na het registreren doorverwezen naar zijn profiel pagina met zijn gegevens (gebruikersnaam en e-mailadres).
+![image](https://github.com/user-attachments/assets/994529d3-b0d1-4ad3-8385-fad73233a63a)
+
+
+# Quiz antwoorden
+De quiz die we maken heeft verschillende vragen én verschillende antwoorden. De vraag is nu: Hoe combineren we de vragen met de antwoorden en bepalen we welk biertje er wordt getoond bij welke antwoorden.
