@@ -27,5 +27,18 @@ Deze backend-registratiefunctie zorgt ervoor dat gebruikers veilig kunnen worden
 ![image](https://github.com/user-attachments/assets/994529d3-b0d1-4ad3-8385-fad73233a63a)
 
 
-# Quiz antwoorden
+# Quiz
 De quiz die we maken heeft verschillende vragen én verschillende antwoorden. De vraag is nu: Hoe combineren we de vragen met de antwoorden en bepalen we welk biertje er wordt getoond bij welke antwoorden.
+
+## Hoe werkt het?
+Elke vraag filtert de bierlijst. Bijvoorbeeld:
+
+Vraag 1: Kies je voor blond of donker?
+
+Kies je donker ➝ Alle category: "blond" bieren worden verwijderd.
+
+Vraag 2: Kies je voor sterk (>7%) of mild (<7%)?
+
+Kies je sterk ➝ Alle bieren met alcohol_percentage < 7 worden verwijderd.
+
+Zo wordt de lijst steeds kleiner totdat een paar bieren overblijven.
