@@ -117,3 +117,39 @@ Mijn team wou graag aan de slag met de quiz views, dus is het voor mij prioritei
 
 Het blijkt dat het best moeilijk is een dynamisch formulier op de frontend klaar te zetten zonder hiervoor backend werk te doen. Dus ga ik in mongoDB een array voor de vragen maken.
 
+## Hi-Fi footer(navigatie)
+Ik probeerde dit effect voor elkaar te krijgen met javascript. Ik dacht als ik een class genaamd "active" maak, deze met js bij het klikken op de <a> tag zet het het gewenenste effect zou moeten opleveren. Het probleem was dat bij het klikken javascript elke manier ingeladen word dus de class bleef niet op active zitten. 
+### Dit was mijn Code; 
+`document.addEventListener('DOMContentLoaded', function() {`
+    `const footerLinks = document.querySelectorAll('.footer-link');   `
+    `footerLinks.forEach(link => {`
+        `link.addEventListener('click', function(event) {`
+            `footerLinks.forEach(l => {`
+                `l.classList.remove('active');`
+            `});`
+            `this.classList.add('active');`
+            `this.querySelector('img').src = this.getAttribute('data-active-image');`
+            `footerLinks.forEach(l => {`
+                `if (l !== this) {`
+                    `l.querySelector('img').src = l.getAttribute('data-inactive-image');`
+                `}`
+            `});`
+
+        `});`
+    `});`
+`});`
+
+Na feedback te hebben gevraagd werd mij aangeraden "currentPath" te gebruiken. Dit heb ik onderzocht en [perplexity AI](https://www.perplexity.ai/) gebruikt.
+### Dit was de code die ik kreeg;
+`app.get('*', (req, res, next) => {`
+  `res.locals.currentPath = req.path;`
+  `next();`
+`});`
+
+<ul class="nav" id="nav">
+  <li class="<%= currentPath === '/' ? 'active' : '' %>"><a href="/">Home</a></li>
+  <li class="<%= currentPath === '/about' ? 'active' : '' %>"><a href="/about">About</a></li>
+  <li class="<%= currentPath === '/contact' ? 'active' : '' %>"><a href="/contact">Contact</a></li>
+</ul>
+
+
