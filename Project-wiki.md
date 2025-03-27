@@ -166,5 +166,5 @@ Duidelijke knoppen in contrasterende kleuren (bijv. geel voor inloggen, rood voo
 
 # Evalueren
 ## Hoe gaan we ons prototype evalueren
-### 
+### We gaan onze app door andere laten testen
 ## Hoe gaan we de resultaten vastleggen
