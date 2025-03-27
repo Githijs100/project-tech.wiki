@@ -163,3 +163,8 @@ Duidelijke knoppen in contrasterende kleuren (bijv. geel voor inloggen, rood voo
 ## Lager
 
 ## Hard Cider
+
+# Evalueren
+## Hoe gaan we ons prototype evalueren
+### 
+## Hoe gaan we de resultaten vastleggen
