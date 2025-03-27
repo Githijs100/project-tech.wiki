@@ -157,7 +157,17 @@ Na feedback te hebben gevraagd werd mij aangeraden "currentPath" te gebruiken. D
 ### Toepassing code
 Het is me uiteindelijk gelukt deze code toe te passen op mijn code en ook on click een image te veranderen. 
 
-*** 
-test
+## Feedback van andere teams
+Ronde 1
+***
+Gebruiker zelf posten
+comments 
+
+Ronde 2
+***
+Titel meer ruimte
+is settings nodig
+bookmark onder profiel (animeer naar acoount)
+kijken naar kleur heart
 
 
