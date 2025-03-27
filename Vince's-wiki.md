@@ -120,24 +120,26 @@ Het blijkt dat het best moeilijk is een dynamisch formulier op de frontend klaar
 ## Hi-Fi footer(navigatie)
 Ik probeerde dit effect voor elkaar te krijgen met javascript. Ik dacht als ik een class genaamd "active" maak, deze met js bij het klikken op de <a> tag zet het het gewenenste effect zou moeten opleveren. Het probleem was dat bij het klikken javascript elke manier ingeladen word dus de class bleef niet op active zitten. 
 ### Dit was mijn Code; 
-```document.addEventListener('DOMContentLoaded', function() {```
-    ```const footerLinks = document.querySelectorAll('.footer-link');   ```
-    ```footerLinks.forEach(link => {```
-        ```link.addEventListener('click', function(event) {```
-            ```footerLinks.forEach(l => {```
-                ```l.classList.remove('active');```
-            ```});```
-            ```this.classList.add('active');```
-            ```this.querySelector('img').src = this.getAttribute('data-active-image');```
-            ```footerLinks.forEach(l => {```
-                ```if (l !== this) {```
-                    ```l.querySelector('img').src = l.getAttribute('data-inactive-image');```
-                ```}```
-            ```});```
+`document.addEventListener('DOMContentLoaded', function() {`
+    `const footerLinks = document.querySelectorAll('.footer-link');   `
+    `footerLinks.forEach(link => {`
+        `link.addEventListener('click', function(event) {`
+            `footerLinks.forEach(l => {`
+                `l.classList.remove('active');`
+            `});`
+            `this.classList.add('active');`
+            `this.querySelector('img').src = this.getAttribute('data-active-image');`
+            `footerLinks.forEach(l => {`
+                `if (l !== this) {`
+                    `l.querySelector('img').src = l.getAttribute('data-inactive-image');`
+                `}`
+            `});`
 
-        ```});```
-    ```});```
-```});```
+        `});`
+    `});`
+`});`
+
+
 
 Na feedback te hebben gevraagd werd mij aangeraden "currentPath" te gebruiken. Dit heb ik onderzocht en [perplexity AI](https://www.perplexity.ai/) gebruikt.
 ### Dit was de code die ik kreeg;
