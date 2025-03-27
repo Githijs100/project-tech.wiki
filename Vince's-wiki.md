@@ -146,10 +146,10 @@ Na feedback te hebben gevraagd werd mij aangeraden "currentPath" te gebruiken. D
   `next();`
 `});`
 
-<ul class="nav" id="nav">
-  <li class="<%= currentPath === '/' ? 'active' : '' %>"><a href="/">Home</a></li>
-  <li class="<%= currentPath === '/about' ? 'active' : '' %>"><a href="/about">About</a></li>
-  <li class="<%= currentPath === '/contact' ? 'active' : '' %>"><a href="/contact">Contact</a></li>
-</ul>
+`<ul class="nav" id="nav">`
+  `<li class="<%= currentPath === '/' ? 'active' : '' %>"><a href="/">Home</a></li>`
+  `<li class="<%= currentPath === '/about' ? 'active' : '' %>"><a href="/about">About</a></li>`
+  `<li class="<%= currentPath === '/contact' ? 'active' : '' %>"><a href="/contact">Contact</a></li>`
+`</ul>`
 
 
