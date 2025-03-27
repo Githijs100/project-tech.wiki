@@ -160,14 +160,14 @@ Het is me uiteindelijk gelukt deze code toe te passen op mijn code en ook on cli
 ## Feedback van andere teams
 Ronde 1
 ***
-Gebruiker zelf posten
-comments 
+* Gebruiker zelf posten
+* comments 
 
 Ronde 2
 ***
-Titel meer ruimte
-is settings nodig
-bookmark onder profiel (animeer naar acoount)
-kijken naar kleur heart
+* Titel meer ruimte
+* is settings nodig
+* bookmark onder profiel (animeer naar acoount)
+* kijken naar kleur heart
 
 
