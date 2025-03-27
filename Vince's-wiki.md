@@ -154,4 +154,9 @@ Na feedback te hebben gevraagd werd mij aangeraden "currentPath" te gebruiken. D
   `<li class="<%= currentPath === '/contact' ? 'active' : '' %>"><a href="/contact">Contact</a></li>`
 `</ul>`
 
+### Toepassing code
+Het is me uiteindelijk gelukt deze code toe te passen op mijn code en ook on click een image te veranderen. 
+
+***test
+
 
