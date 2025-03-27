@@ -157,6 +157,6 @@ Na feedback te hebben gevraagd werd mij aangeraden "currentPath" te gebruiken. D
 ### Toepassing code
 Het is me uiteindelijk gelukt deze code toe te passen op mijn code en ook on click een image te veranderen. 
 
-***test
+*** test
 
 
