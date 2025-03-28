@@ -170,4 +170,9 @@ Ronde 2
 * bookmark onder profiel (animeer naar acoount)
 * kijken naar kleur heart
 
+# Hi-Fi ontwerp in html & css.
+Dit zijn de schermen voor mijn Hi-Fi ontwerp. Links is het Figma ontwerp en rechts is het gecodeerde eindresultaat.
+![image](https://github.com/user-attachments/assets/1662b3ad-79e2-422a-9b5a-170bafa09c0c)
+
+
 
