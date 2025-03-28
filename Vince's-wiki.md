@@ -174,5 +174,11 @@ Ronde 2
 Dit zijn de schermen voor mijn Hi-Fi ontwerp. Links is het Figma ontwerp en rechts is het gecodeerde eindresultaat.
 ![image](https://github.com/user-attachments/assets/1662b3ad-79e2-422a-9b5a-170bafa09c0c)
 
+Nu dat ik het hoofdontwerp gedaan heb zijn er nog een aantal dingen die ik wil doen voor de deadline.
+* Afbeeldingen en titels dynamisch maken.
+* animaties maken waar relevant
+* Css opschonen (prettier) 
+* Ejs linter configureren.
+
 
 
