@@ -180,5 +180,13 @@ Nu dat ik het hoofdontwerp gedaan heb zijn er nog een aantal dingen die ik wil d
 * Css opschonen (prettier) 
 * Ejs linter configureren.
 
+# Week 14
+## Feed pagina dynamisch maken
+Ik wil graag de feed pagina vullen met dynamische content. Hiervoor wil ik ejs functies gebruiken om te laden vanuit een database. Ik ga vragen aan Berry of dit een taak voor mij is of iets wat ik zou moeten overlaten aan de backenders.
+***
+Het is mogelijk voor mij om te doen, maar na wat onderzoek te doen zou ik hiervoor ook veel back-end kennis nodig hebben, zoals de werking van mongoDB
+
+## Animaties
+Om duidelijk te maken waar de biertjes die je bookmarked worden opgeslagen, wil ik een animatie maken van een bookmark die naar de profielpagina gaat. 
 
 
