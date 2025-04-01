@@ -188,5 +188,8 @@ Het is mogelijk voor mij om te doen, maar na wat onderzoek te doen zou ik hiervo
 
 ## Animaties
 Om duidelijk te maken waar de biertjes die je bookmarked worden opgeslagen, wil ik een animatie maken van een bookmark die naar de profielpagina gaat. 
+***
+
+
 
 
