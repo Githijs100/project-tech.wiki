@@ -189,7 +189,7 @@ Het is mogelijk voor mij om te doen, maar na wat onderzoek te doen zou ik hiervo
 ## Animaties
 Om duidelijk te maken waar de biertjes die je bookmarked worden opgeslagen, wil ik een animatie maken van een bookmark die naar de profielpagina gaat. 
 ***
-
+Ik heb er nu voor gezorgd dat als je op de bookmark klikt deze goud kleurt en beweegt naar het profiel logo dmv een animatie. Het probleem waar ik nu tegen aan loop is dat ik niet weet hoe ik de class kan ontdoen bij een tweede click op de bookmark. Mijn logica was een else if statement die checked of de class voor een fill erop staat en zo ja de class fill vervangt door een regular. Ik moet even uitvogelen hoe ik deze logica kan toepassen.
 
 
 
