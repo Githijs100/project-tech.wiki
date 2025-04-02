@@ -199,6 +199,11 @@ Thijs heeft een groot gedeelte van de javascript voor de quizpagina werkende gem
 3. Als volgede stap om de gebruikers ervaring te verbeteren heb ik de index van de huidige quizvraag toegevoegd.
 4. Vervolgens ben ik gaan kijken naar hoe ik een bierglas kan ontwikkelen in css dat langzaam gevuld wordt naarmate de stappen vorderen.
 
+## Animatie van gevuld bierglas.
+Dit is iets wat we graag in ons product wouden en ik ook graag tijd aan wou besteden. Het idee was om per stap het glas langzaam aan meer te vullen, wat voor de gebruiker zou werken als een soort progressie bar.
+
+### Werking
+Eerder had ik elke vraag een index nummer gegeven. Op basis van dit indexnummer krijgt het glas, gemaakt van css divjes, een bepaalde class toegewezen. Elke class veranderd de "height" "property", zodat het lijkt dat het glass geleidelijk voller wordt.
 
 
 
