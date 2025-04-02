@@ -196,6 +196,8 @@ Thijs heeft een groot gedeelte van de javascript voor de quizpagina werkende gem
 ***
 1. Als eerste heb ik wat basis styling toegevoegd aan de elementen en de huisstijl toegepast
 2. Daarna heb ik een index aan de javascript toegevoegd om op basis hiervan de quiz antwoorden met a, b, c etc te labelen.
+3. Als volgede stap om de gebruikers ervaring te verbeteren heb ik de index van de huidige quizvraag toegevoegd.
+4. Vervolgens ben ik gaan kijken naar hoe ik een bierglas kan ontwikkelen in css dat langzaam gevuld wordt naarmate de stappen vorderen.
 
 
 
