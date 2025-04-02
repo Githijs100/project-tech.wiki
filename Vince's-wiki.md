@@ -191,5 +191,15 @@ Om duidelijk te maken waar de biertjes die je bookmarked worden opgeslagen, wil 
 ***
 Ik heb er nu voor gezorgd dat als je op de bookmark klikt deze goud kleurt en beweegt naar het profiel logo dmv een animatie. Het probleem waar ik nu tegen aan loop is dat ik niet weet hoe ik de class kan ontdoen bij een tweede click op de bookmark. Mijn logica was een else if statement die checked of de class voor een fill erop staat en zo ja de class fill vervangt door een regular. Ik moet even uitvogelen hoe ik deze logica kan toepassen.
 
+## Quiz pagina
+Thijs heeft een groot gedeelte van de javascript voor de quizpagina werkende gemaakt. We hebben nu de mogelijkheid om vragen te beantwoorden en op basis hiervan een biertje te koppelen aan de antwoorden. Nu is het aan mij om dit te **stylen** en **gebruiksvriendelijk** te maken.
+***
+1. Als eerste heb ik wat basis styling toegevoegd aan de elementen en de huisstijl toegepast
+2. Daarna heb ik een index aan de javascript toegevoegd om op basis hiervan de quiz antwoorden met a, b, c etc te labelen.
+
+
+
+
+
 
 
