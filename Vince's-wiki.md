@@ -206,8 +206,7 @@ Dit is iets wat we graag in ons product wouden en ik ook graag tijd aan wou best
 Eerder had ik elke vraag een index nummer gegeven. Op basis van dit indexnummer krijgt het glas, gemaakt van css divjes, een bepaalde class toegewezen. Elke class veranderd de "height" "property", zodat het lijkt dat het glass geleidelijk voller wordt.
 
 -to do: header terug naar home laten lijden.
-
-
+-afbeelding als site kop toevoegen
 
 
 
