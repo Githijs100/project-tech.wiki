@@ -27,8 +27,40 @@ Zoals je kan zien laat die wel alle data zien in de terminal
 
 Een ander probleem waar ik achter kwam bij het testen is dat bij de gratis versie van onze api er een limiet zit aan de api key. Dit was alleen op te lossen door een andere key te gebruiken
 
+De api werkt als volgt:
+Je kan bieren ophalen uit de api. Ik heb dit gedaan door te kunnen zoeken naar specifieke bieren. Maar de api haalt niet alleen de bier namen op, maar ook de kenmerken ervan. De volgende kenmerken staan er allemaal in.
+sku:""
+name:""
+brewery:""
+rating:""
+category:""
+sub_category_1:""
+sub_category_2:""
+sub_category_3:""
+description:""
+region:""
+country:""
+abv:""
+ibu:""
+calories_per_serving_12oz:""
+carbs_per_serving_12oz:""
+tasting_notes:""
+food_pairing:""
+suggested_glassware:""
+serving_temp_f:""
+serving_temp_c:""
+beer_type:""
+features:""
+
+Het enige nadeel van deze api is dat die geen plaatjes heeft.
+
 ## Feedback
 Er was voor deze week niet heel veel feedback. We hadden als 
 
 
 # Week 7
+# Week 8
+## API alweer fixen
+Er was ergens wat fout gegaan bij een merge, waardoor de code van de api er helemaal uit was. Het was gelukkig wel alleen fout in de main en niet de de branch waar ik het in had gemaakt. Alleen elke keer dat ik hem ging uittesten, kon die weer geen data ophalen. Na lang zoeken had ik eindelijk de fout gevonden. De fout zat uiteindelijk in een van de eerste regels in de server.js. Er stond 'const fetch = require("node-fetch"). Dit is een npm die we helemaal niet hebben en ook niet nodig is, aangezien in ingebouwd in het systeem zit. Door die regel te verwijderen werkte alles weer.
+## Profiel
+Als je je profiel pagina in ging stond er nu nog "gebruikersnaam" terwijl hier de naam van de persoon moet komen te staan. Als je je registreerd komt je naam in de database te staan en kan je dit simpel eruit halen.
