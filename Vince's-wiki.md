@@ -206,7 +206,11 @@ Dit is iets wat we graag in ons product wouden en ik ook graag tijd aan wou best
 Eerder had ik elke vraag een index nummer gegeven. Op basis van dit indexnummer krijgt het glas, gemaakt van css divjes, een bepaalde class toegewezen. Elke class veranderd de "height" "property", zodat het lijkt dat het glass geleidelijk voller wordt.
 
 ## Detailpagina gekozen biertje
-
+Als de quiz af is gerond en er een gepast biertje is gevonden moet dit visueel netjes eruit zien. Ook wil ik de optie geven om een biertje op te slaan en de gebruiker moet op de afbeelding kunnen klikken om meer info te krijgen.
+***
+Er werd mij gevraagd of ik een werkende bookmark functie kon maken, maar dit kan niet voordat: 
+* Sessions werken
+* De bier id's in mongodb staan
 
 ### to do: 
 * -header terug naar home laten lijden.
