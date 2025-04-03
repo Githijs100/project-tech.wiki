@@ -21,6 +21,9 @@ Optie 2
 ![image](https://github.com/user-attachments/assets/56de5ee5-6602-44d1-b8fa-1768726d8aaa)
 ## Background-color
 ![image](https://github.com/user-attachments/assets/28270c20-c64a-4e0a-a4ae-5dc002f0508f)
+Hi-Fi schermschetsen
+![image](https://github.com/user-attachments/assets/df040cb4-3a04-4187-ab97-8d68433d1c9b)
+
 
 Nieuwe stijlblad
 ![image](https://github.com/user-attachments/assets/6c3c63fd-cd95-403d-ab46-d5c988c4754d)
