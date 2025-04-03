@@ -21,6 +21,7 @@ Voor dit concept kiezen wij ervoor te focussen op jongeren van 18/tm 30 jaar, om
 <sup>
 [umass.edu](umass.edu) Demographics of Craft Beer : Department of Economics : UMass ...
 
+
 [thebrewermagazine.com](thebrewermagazine.com) New Research Reveals Current Beer Consumption Rates Influenced Mostly By History of Personal 
 Choice - - The Brewer Magazine
 
