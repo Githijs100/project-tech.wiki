@@ -2,10 +2,19 @@ Voert een diepgaand en uitgebreid onderzoek uit, inclusief kwalitatieveen kwanti
 wensen en behoeften van gebruikers.
 
 ## Kwalitatitief & kwantitatief onderzoek
-Voor ons project leek het ons overbodig om enquetes etc op te stellen, omdat er heel veel bestaande onderzoeken zijn die gratis beschikbaar zijn. Een student heeft zijn thesis gedaan over; **Do Dutch youngsters embrace the Craft Beer Revolution?** wat zeer relevant is voor ons project. 
+Voor ons project leek het ons overbodig om enquetes etc op te stellen, omdat er heel veel bestaande onderzoeken zijn die gratis beschikbaar zijn. Zo heeft eenn student bijvoorbeeld zijn thesis gedaan over; **Do Dutch youngsters embrace the Craft Beer Revolution?** wat zeer relevant is voor ons project. 
 
 Apps zijn namelijk vaak gericht op jongeren, die comfortabel zijn met het digitale landschap en is het dus fijn om te weten of we hierop kunnen focussen tijdens het ontwerpen. Als de doelgroep bijvoorbeeld 70+ is, zijn bepaalde "logische" functies (zoals op het logo klikken om terug naar home gaan) niet logisch.
 
+## Getrokken conclusie (uit onderstaande bronnen)
+Hoewel de beschikbare onderzoeksgegevens geen exacte gemiddelde leeftijd voor speciaalbierdrinkers in Nederland verschaffen, wijst de analyse consistent op een significante groep jonge volwassen consumenten (18-30 jaar), met name voor alcoholarme speciaalbieren. Daarnaast is er een opmerkelijke consumptie van speciaalbier onder oudere volwassenen (65 jaar en ouder), wat suggereert dat speciaalbier een brede aantrekkingskracht heeft over verschillende leeftijdscohorten in Nederland. Het ontbreken van specifieke data voor Amsterdam betekent dat de conclusies voornamelijk gebaseerd zijn op nationale trends. Deze bevindingen hebben implicaties voor brouwerijen, marketeers en retailers in de Nederlandse drankenindustrie. Brouwerijen kunnen overwegen hun productontwikkeling en marketinginspanningen af te stemmen op de verschillende voorkeuren van zowel jongere als oudere speciaalbierconsumenten. Retailers kunnen hun assortiment optimaliseren op basis van deze leeftijdsgerelateerde consumptiepatronen.
+
+## Concept relevantie
+Voor dit concept kiezen wij ervoor te focussen op jongeren van 18/tm 30 jaar, omdat deze groep aan de volgende drie kwalificaties voldoet;
+* Drinkt speciaalbier 
+* Is van legale drinkleeftijd (in Nederland)
+* Maakt van speciaalbier regelmatig een sociale gebeurtenis
+* Is digitaal bekwaam
 
 [umass.edu](umass.edu) Demographics of Craft Beer : Department of Economics : UMass ...
 
