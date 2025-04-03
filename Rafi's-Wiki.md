@@ -11,8 +11,10 @@ Nu gaan we echt aan het project beginnen en het eerste wat ik ging doen was de j
 
 ## Lo-Fi schermen maken
 Voordat we gingen programmeren wilde we eerst een ruwe schets hebben van hoe het er uit zou kunnen komen te zien. Iedereen heeft een eigen versie gemaakt. Hieronder de mijne:
+<br>
 <img width="178" alt="Scherm­afbeelding 2025-04-03 om 22 55 52" src="https://github.com/user-attachments/assets/7c840705-9e38-45ab-bebd-36aa7ca4d373" />
 <img width="175" alt="Scherm­afbeelding 2025-04-03 om 22 56 16" src="https://github.com/user-attachments/assets/c285db18-6d02-41dc-aab8-4f07b45cac05" />
+<br>
 <img width="174" alt="Scherm­afbeelding 2025-04-03 om 22 56 48" src="https://github.com/user-attachments/assets/0acfa91a-5223-49e8-9b1a-fc642dde7439" />
 
 
