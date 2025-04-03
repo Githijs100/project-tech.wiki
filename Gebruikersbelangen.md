@@ -43,7 +43,7 @@ Choice - - The Brewer Magazine
 </sup>
 
 
-De bronnen die ik hierboven heb genoteerd, zijn passend omdat ze direct relevant zijn voor de vraag naar de gemiddelde leeftijd van speciaalbierdrinkers in Nederland en de bredere context van speciaalbierconsumptie. 
+_De bronnen die ik hierboven heb genoteerd, zijn passend omdat ze direct relevant zijn voor de vraag naar de gemiddelde leeftijd van speciaalbierdrinkers in Nederland en de bredere context van speciaalbierconsumptie._
 
 ## Getrokken conclusie (uit onderstaande bronnen)
 Hoewel de beschikbare onderzoeksgegevens geen exacte gemiddelde leeftijd voor speciaalbierdrinkers in Nederland verschaffen, wijst de analyse consistent op een significante groep jonge volwassen consumenten (18-30 jaar), met name voor alcoholarme speciaalbieren. Daarnaast is er een opmerkelijke consumptie van speciaalbier onder oudere volwassenen (65 jaar en ouder), wat suggereert dat speciaalbier een brede aantrekkingskracht heeft over verschillende leeftijdscohorten in Nederland. Het ontbreken van specifieke data voor Amsterdam betekent dat de conclusies voornamelijk gebaseerd zijn op nationale trends. (De VS in het speciaal)
