@@ -7,16 +7,6 @@ Voor ons project leek het ons overbodig om enquetes etc op te stellen, omdat er 
 ## Trends & ontwikkelingen
 Belangrijke trends in Nederland omvatten dat jongere volwassenen (18-30 jaar) de verkenning en innovatie binnen de speciaalbier markt stimuleren. Er is een significante toename in de consumptie van alcoholarme speciaalbieren onder deze demografische groep. Ouderen (65+) behouden een voorkeur voor speciaalbier, maar tonen minder geneigdheid om nieuwe varianten te proberen. De algemene markt ziet ook een verschuiving naar speciaalbieren met een lager alcoholpercentage en de toenemende populariteit van stijlen zoals IPA. Deze verschuivingen suggereren dat de Nederlandse speciaalbier markt dynamisch is, met verschillende factoren die de consumptiepatronen van verschillende leeftijdsgroepen beïnvloeden.
 
-## Getrokken conclusie (uit onderstaande bronnen)
-Hoewel de beschikbare onderzoeksgegevens geen exacte gemiddelde leeftijd voor speciaalbierdrinkers in Nederland verschaffen, wijst de analyse consistent op een significante groep jonge volwassen consumenten (18-30 jaar), met name voor alcoholarme speciaalbieren. Daarnaast is er een opmerkelijke consumptie van speciaalbier onder oudere volwassenen (65 jaar en ouder), wat suggereert dat speciaalbier een brede aantrekkingskracht heeft over verschillende leeftijdscohorten in Nederland. Het ontbreken van specifieke data voor Amsterdam betekent dat de conclusies voornamelijk gebaseerd zijn op nationale trends. Deze bevindingen hebben implicaties voor brouwerijen, marketeers en retailers in de Nederlandse drankenindustrie. Brouwerijen kunnen overwegen hun productontwikkeling en marketinginspanningen af te stemmen op de verschillende voorkeuren van zowel jongere als oudere speciaalbierconsumenten. Retailers kunnen hun assortiment optimaliseren op basis van deze leeftijdsgerelateerde consumptiepatronen.
-
-## Concept relevantie
-Voor dit concept kiezen wij ervoor te focussen op jongeren van 18/tm 30 jaar, omdat deze groep aan de volgende drie kwalificaties voldoet;
-* Drinkt speciaalbier 
-* Is van legale drinkleeftijd (in Nederland)
-* Maakt van speciaalbier regelmatig een sociale gebeurtenis
-* Is digitaal bekwaam
-
 # Bronnen 
 <sup>
 [umass.edu](umass.edu) Demographics of Craft Beer : Department of Economics : UMass ...
@@ -55,6 +45,8 @@ Choice - - The Brewer Magazine
 [nber.org](nber.org) Millennials and the Take-Off of Craft Brands: Preference Formation in the U.S. Beer Industry
 </sup>
 
+## Getrokken conclusie (uit onderstaande bronnen)
+Hoewel de beschikbare onderzoeksgegevens geen exacte gemiddelde leeftijd voor speciaalbierdrinkers in Nederland verschaffen, wijst de analyse consistent op een significante groep jonge volwassen consumenten (18-30 jaar), met name voor alcoholarme speciaalbieren. Daarnaast is er een opmerkelijke consumptie van speciaalbier onder oudere volwassenen (65 jaar en ouder), wat suggereert dat speciaalbier een brede aantrekkingskracht heeft over verschillende leeftijdscohorten in Nederland. Het ontbreken van specifieke data voor Amsterdam betekent dat de conclusies voornamelijk gebaseerd zijn op nationale trends. Deze bevindingen hebben implicaties voor brouwerijen, marketeers en retailers in de Nederlandse drankenindustrie. Brouwerijen kunnen overwegen hun productontwikkeling en marketinginspanningen af te stemmen op de verschillende voorkeuren van zowel jongere als oudere speciaalbierconsumenten. Retailers kunnen hun assortiment optimaliseren op basis van deze leeftijdsgerelateerde consumptiepatronen.
 ## Onderzoek naar de gemiddelde leeftijd van speciaalbier drinkers.
 Ik heb verschillende rapporten laten analyseren en hieruit conclusies laten trekken.
 
@@ -62,7 +54,14 @@ Uit de resultaten blijkt dat de groep van 25 tot 34-jarigen een aanzienlijk deel
 
 Een recent rapport uit 2024 geeft aan dat wereldwijd de leeftijdsgroep van 21 tot 35 jaar de grootste marktaandeel heeft in de speciaalbierconsumptie, gevolgd door de groep van 40 tot 54 jaar. Dit benadrukt het belang van jongere volwassenen in de speciaalbier markt.
 
-# Jobstories
+## Concept relevantie
+Voor dit concept kiezen wij ervoor te focussen op jongeren van 18/tm 30 jaar, omdat deze groep aan de volgende drie kwalificaties voldoet;
+* Drinkt speciaalbier 
+* Is van legale drinkleeftijd (in Nederland)
+* Maakt van speciaalbier regelmatig een sociale gebeurtenis
+* Is digitaal bekwaam]
+
+## Jobstories
 Job stories zijn een manier om gebruikersbehoeften te beschrijven met de nadruk op de situatie, motivatie en het gewenste resultaat van de gebruiker. Dit is onze eerste stap naar het definiëren van de gebruikersbehoeften. Per persoon hebben we 5 vragen geformuleerd, dus in totaal zijn het 15 job-stories
 
 
