@@ -7,7 +7,8 @@ Optie 2
 ![image](https://github.com/user-attachments/assets/62b001e8-9d99-4c2b-8050-a25596390266)
 
 # Me-Fi
-![image](https://github.com/user-attachments/assets/7c7142f0-cc6e-413b-89f3-5a7c19ec5aca)
+![image](https://github.com/user-attachments/assets/e840d531-6b58-4290-bd14-eb90b94a85bc)
+
 # Iteraties voor Hi-Fi design
 ## Font
 ![image](https://github.com/user-attachments/assets/23ba1f2a-9ab5-426e-94e2-98f18d69673b)
