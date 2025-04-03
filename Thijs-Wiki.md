@@ -32,7 +32,9 @@ De quiz die we maken heeft verschillende vragen én verschillende antwoorden. De
 
 ## Hoe werkt het?
 
-Dit proces begint met het laden van een JSON-bestand, waarin alle relevante biergegevens zijn opgeslagen, zoals land van herkomst, alcoholpercentage, biersoort en aanbevolen foodpairing.
+Dit proces begint met het laden van een JSON-bestand, waarin alle relevante biergegevens zijn opgeslagen, zoals land van herkomst, alcoholpercentage, biersoort en aanbevolen foodpairing. 
+![image](https://github.com/user-attachments/assets/d02c3264-15f0-4ba4-8b13-f69c6ef9faba)
+
 
 ### Stap 1: Het laden van de biergegevens
 Zodra de gebruiker de quiz start, wordt er een asynchrone fetch-aanroep uitgevoerd naar het bestand bieren.json. De ingeladen gegevens worden opgeslagen in de variabele beerData. Wanneer er een fout optreed tijdens dit proces, wordt dit aangegeven met een foutmelding in de console: "fout bij het laden van de bieren".
@@ -43,7 +45,9 @@ De quiz bestaat uit een reeks vragen die de gebruiker begeleiden naar een bierke
 Bij sommige vragen worden de antwoordopties statisch gedefinieerd, zoals het land van herkomst en de biersoort. voedselvoorkeuren vragen worden dynamisch gegenereerd uit de JSON-data. Dit gebeurt door een verzameling van unieke waarden te maken met behulp van new Set(), zodat er geen dubbele antwoord opties verschijnen.
 
 ### Stap 3: Gebruikerskeuzes opslaan en filteren
-Elke keer dat een gebruiker een antwoord selecteert, wordt hun keuze opgeslagen in het object userChoices, en de quiz gaat automatisch naar de volgende vraag. Nadat de gebruiker alle vragen heeft beantwoord, begint het filterproces.
+Elke keer dat een gebruiker een antwoord selecteert, wordt hun keuze opgeslagen in het object userChoices, en de quiz gaat automatisch naar de volgende vraag. Nadat de gebruiker alle vragen heeft beantwoord, begint het filterproces. 
+![image](https://github.com/user-attachments/assets/d87fd220-c866-485d-93a9-942ff9813551)
+
 
 Het filteren van bieren gebeurt op basis van de ingevulde voorkeuren:
 
@@ -56,7 +60,9 @@ Het alcoholpercentage wordt omgezet naar een numerieke waarde, zodat er correct 
 De biersoort moet overeenkomen met de voorkeur van de gebruiker.
 
 Stap 4: Het resultaat tonen
-Als de filtering meerdere bieren oplevert, wordt er willekeurig één bier gekozen en getoond aan de gebruiker. Het resultaat bestaat uit de naam van het bier, het land van herkomst, het alcoholpercentage en de biersoort.
+Als de filtering meerdere bieren oplevert, wordt er willekeurig één bier gekozen en getoond aan de gebruiker. Het resultaat bestaat uit de naam van het bier, het land van herkomst, het alcoholpercentage en de biersoort. 
+![image](https://github.com/user-attachments/assets/12f34a22-33f2-478b-9040-c7bb1df2d9dd)
+
 
 Mocht er geen bier gevonden worden dat aan alle voorkeuren voldoet, dan krijgt de gebruiker een melding met de suggestie om andere keuzes te proberen: "Geen passende bieren gevonden. Probeer andere keuzes!"
 
