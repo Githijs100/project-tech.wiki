@@ -60,5 +60,7 @@ Als de filtering meerdere bieren oplevert, wordt er willekeurig één bier gekoz
 
 Mocht er geen bier gevonden worden dat aan alle voorkeuren voldoet, dan krijgt de gebruiker een melding met de suggestie om andere keuzes te proberen: "Geen passende bieren gevonden. Probeer andere keuzes!"
 
+# JSON naar MongoDB
+
 
 
