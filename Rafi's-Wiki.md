@@ -50,27 +50,49 @@ Een ander probleem waar ik achter kwam bij het testen is dat bij de gratis versi
 De api werkt als volgt:
 Je kan bieren ophalen uit de api. Ik heb dit gedaan door te kunnen zoeken naar specifieke bieren. Maar de api haalt niet alleen de bier namen op, maar ook de kenmerken ervan. De volgende kenmerken staan er allemaal in.
 sku:""
+
 name:""
+
 brewery:""
+
 rating:""
+
 category:""
+
 sub_category_1:""
+
 sub_category_2:""
+
 sub_category_3:""
+
 description:""
+
 region:""
+
 country:""
+
 abv:""
+
 ibu:""
+
 calories_per_serving_12oz:""
+
 carbs_per_serving_12oz:""
+
 tasting_notes:""
+
 food_pairing:""
+
 suggested_glassware:""
+
 serving_temp_f:""
+
 serving_temp_c:""
+
 beer_type:""
+
 features:""
+
 
 Het enige nadeel van deze api is dat die geen plaatjes heeft.
 
