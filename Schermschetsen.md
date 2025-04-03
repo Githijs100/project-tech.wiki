@@ -15,7 +15,7 @@ Optie 2
 ## Nav Color
 ![image](https://github.com/user-attachments/assets/44f9f768-7340-464f-a7a7-a148422cfba4)
 ## Nav icons
-![image](https://github.com/user-attachments/assets/8fdea89c-10e5-43dd-a0f4-a0053433baac)
+![image](https://github.com/user-attachments/assets/56de5ee5-6602-44d1-b8fa-1768726d8aaa)
 ## Background-color
 ![image](https://github.com/user-attachments/assets/28270c20-c64a-4e0a-a4ae-5dc002f0508f)
 
