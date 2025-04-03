@@ -215,6 +215,7 @@ Er werd mij gevraagd of ik een werkende bookmark functie kon maken, maar dit kan
 ### to do: 
 * -header terug naar home laten lijden.
 * -afbeelding als site kop toevoegen
+* -registratie stylen
 
 
 
