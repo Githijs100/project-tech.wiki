@@ -67,19 +67,20 @@ Uit job stories kunnen we concluderen dat we tijdens het opzetten van de require
 * **Accountcreatie en beheer:** Voor personalisatie en het opslaan van voorkeuren.
 * **Geavanceerde zoek- en filterfunctionaliteit:**
     * Filteren op alcoholpercentage (met rangebalk).
-    * Filteren op allergenen.
     * Zoeken op biernaam, stijl, brouwerij, etc.
 * **Detaillering van het bier zelf:**
     * prijzen
     * een beschrijving.
 
 **Should Have (Belangrijk, maar niet cruciaal):**
-
+* **Filtering
+    * Filteren op allergenen.
 * **Persoonlijke Lijsten:**
     * Wishlist (toekomstige bieren).
     * Opgeslagen bieren (favorieten).
 * **Gebruikersinteractie:**
     * Beoordelingen en ratings.
+
 
 **Nice to Have (Wenselijk, maar kan later toegevoegd worden):**
 
