@@ -18,7 +18,7 @@ Voor dit concept kiezen wij ervoor te focussen op jongeren van 18/tm 30 jaar, om
 * Is digitaal bekwaam
 
 # Bronnen 
-
+<sup>
 [umass.edu](umass.edu) Demographics of Craft Beer : Department of Economics : UMass ...
 
 [thebrewermagazine.com](thebrewermagazine.com) New Research Reveals Current Beer Consumption Rates Influenced Mostly By History of Personal 
@@ -52,6 +52,7 @@ Choice - - The Brewer Magazine
 [duvelmoortgat.com](duvelmoortgat.com) Duvel Moortgat
 
 [nber.org](nber.org) Millennials and the Take-Off of Craft Brands: Preference Formation in the U.S. Beer Industry
+</sup>
 
 ## Onderzoek naar de gemiddelde leeftijd van speciaalbier drinkers.
 Ik heb verschillende rapporten laten analyseren en hieruit conclusies laten trekken.
