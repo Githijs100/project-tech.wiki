@@ -64,5 +64,7 @@ Er was voor deze week niet heel veel feedback. We hadden als
 Er was ergens wat fout gegaan bij een merge, waardoor de code van de api er helemaal uit was. Het was gelukkig wel alleen fout in de main en niet de de branch waar ik het in had gemaakt. Alleen elke keer dat ik hem ging uittesten, kon die weer geen data ophalen. Na lang zoeken had ik eindelijk de fout gevonden. De fout zat uiteindelijk in een van de eerste regels in de server.js. Er stond 'const fetch = require("node-fetch"). Dit is een npm die we helemaal niet hebben en ook niet nodig is, aangezien in ingebouwd in het systeem zit. Door die regel te verwijderen werkte alles weer.
 ## Profiel
 Als je je profiel pagina in ging stond er nu nog "gebruikersnaam" terwijl hier de naam van de persoon moet komen te staan. Als je je registreerd komt je naam in de database te staan en kan je dit simpel eruit halen.
+## Plaatjes toevoegen
+Heb geprobeerd plaatjes toe te voegen, zodat we niet de hele tijd hetzelfde plaatje zien. Dit is mij alleen helaas niet gelukt. Onze api heeft standaard geen plaatjes, dus die moeten we zelf toevoegen. Dit werkt alleen helaas niet. Het is vast wel mogelijk, maar toch lukt het ons niet.
 ## Bier opslaan
 Ik ben bezig geweest met ervoor kunnen zorgen dat de gebruiker biertjes kan opslaan.
