@@ -8,6 +8,7 @@ De eerste 2 weken waren niet echt belangrijk voor het project. Ik was hier allee
 # Week 3
 ## De juiste API zoeken
 Nu gaan we echt aan het project beginnen en het eerste wat ik ging doen was de juiste api vinden. Het was hierbij belangrijk dat het een api was met een json bestand. We hebben uiteindelijk een api gevonden genaamd **_Beer_**. De api is te vinden op rapidapi.com
+
 <img width="521" alt="Scherm­afbeelding 2025-04-03 om 23 05 30" src="https://github.com/user-attachments/assets/945ec4c3-baff-4a33-919b-9aada964cc7a" />
 
 
