@@ -2,11 +2,7 @@ Voert een diepgaand en uitgebreid onderzoek uit, inclusief kwalitatieveen kwanti
 wensen en behoeften van gebruikers.
 
 ## Kwalitatitief & kwantitatief.
-Voor ons project leek het ons overbodig om enquetes etc op te stellen, omdat er heel veel bestaande onderzoeken zijn die gratis beschikbaar zijn. Een student heeft zijn thesis gedaan over;
-
->Do Dutch youngsters embrace the Craft Beer Revolution?
-
-wat zeer relevant is voor ons project. 
+Voor ons project leek het ons overbodig om enquetes etc op te stellen, omdat er heel veel bestaande onderzoeken zijn die gratis beschikbaar zijn. Een student heeft zijn thesis gedaan over; **Do Dutch youngsters embrace the Craft Beer Revolution?** wat zeer relevant is voor ons project. 
 
 Apps zijn namelijk vaak gericht op jongeren, die comfortabel zijn met het digitale landschap en is het dus fijn om te weten of we hierop kunnen focussen tijdens het ontwerpen. Als de doelgroep bijvoorbeeld 70+ is, zijn bepaalde "logische" functies (zoals op het logo klikken om terug naar home gaan) niet logisch.
 
