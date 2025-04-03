@@ -25,6 +25,8 @@ Voordat we gingen programmeren wilde we eerst een ruwe schets hebben van hoe het
 ## Server aanmaken
 Het begon gewoon met een simpele server. 
 
+<img width="359" alt="Scherm­afbeelding 2025-04-03 om 23 09 48" src="https://github.com/user-attachments/assets/338e581f-e652-4925-9d77-351e44e70077" />
+
 ## Node modules geinstaleerd
 <img width="333" alt="Scherm­afbeelding 2025-04-03 om 23 07 12" src="https://github.com/user-attachments/assets/d9e4e930-55dc-405b-b298-be6d6c0d6bb5" />
 
