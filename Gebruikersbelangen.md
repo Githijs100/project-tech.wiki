@@ -59,6 +59,7 @@ Uit job stories kunnen we concluderen dat we tijdens het opzetten van de require
 * **Matching & Aanbevelingen:**
     * Bijpassende borrelplanken/snacks bij bierstijlen.
 
+***
 
 # MoSCoW-lijst
 
