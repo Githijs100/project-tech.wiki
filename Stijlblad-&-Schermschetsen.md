@@ -25,8 +25,7 @@ Optie 2
 Nieuwe stijlblad
 ![image](https://github.com/user-attachments/assets/6c3c63fd-cd95-403d-ab46-d5c988c4754d)
 ![image](https://github.com/user-attachments/assets/c5f2f9ba-d849-4b58-a59a-0dbe838cd5ba)
-![image](https://github.com/user-attachments/assets/28b1fdc1-30fe-4f70-b7e0-f5a269c5ea2b)
-
+![image](https://github.com/user-attachments/assets/bac4fd62-04d2-44c0-bff2-407fbf36b51a)
 
 
 
