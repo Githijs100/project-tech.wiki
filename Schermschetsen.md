@@ -6,5 +6,22 @@ Optie 1
 Optie 2
 ![image](https://github.com/user-attachments/assets/62b001e8-9d99-4c2b-8050-a25596390266)
 
+# Me-Fi
+![image](https://github.com/user-attachments/assets/290fd23d-cca8-4a42-bf35-bba4fab9fb87)
+
+# Iteraties voor Hi-Fi design
+## Font
+![image](https://github.com/user-attachments/assets/23ba1f2a-9ab5-426e-94e2-98f18d69673b)
+## Nav Color
+![image](https://github.com/user-attachments/assets/44f9f768-7340-464f-a7a7-a148422cfba4)
+## Nav icons
+![image](https://github.com/user-attachments/assets/8fdea89c-10e5-43dd-a0f4-a0053433baac)
+## Background-color
+![image](https://github.com/user-attachments/assets/28270c20-c64a-4e0a-a4ae-5dc002f0508f)
+
+
+
+
+
 
 
