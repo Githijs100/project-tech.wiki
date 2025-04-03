@@ -62,6 +62,8 @@ Voor dit concept kiezen wij ervoor te focussen op jongeren van 18/tm 30 jaar, om
 * Maakt van speciaalbier regelmatig een sociale gebeurtenis
 * Is digitaal bekwaam]
 
+***
+
 ## Jobstories
 Job stories zijn een manier om gebruikersbehoeften te beschrijven met de nadruk op de situatie, motivatie en het gewenste resultaat van de gebruiker. Dit is onze eerste stap naar het definiëren van de gebruikersbehoeften. Per persoon hebben we 5 vragen geformuleerd, dus in totaal zijn het 15 job-stories
 
