@@ -60,24 +60,35 @@ Uit job stories kunnen we concluderen dat we tijdens het opzetten van de require
     * Bijpassende borrelplanken/snacks bij bierstijlen.
 
 
+# MoSCoW-lijst
 
-# MoSCoW
+**Must Have (Essentieel):**
 
-Must have
-Account aanmaken
-Filters
-Zoekfunctie
-Should have
-Whislist
-Opgeslagen bieren
-Allergieën
-Out of the box filters
-Prijzen
-Nice to have
-Beschikbaarheid bieren (waar te vinden)
-Rating
-Rangebalk (voor alcoholpercentage)
-Vriendenpagina
-Snacks bij bieren
-Animaties
-Populaire bieren
+* **Accountcreatie en beheer:** Voor personalisatie en het opslaan van voorkeuren.
+* **Geavanceerde zoek- en filterfunctionaliteit:**
+    * Filteren op alcoholpercentage (met rangebalk).
+    * Filteren op allergenen.
+    * Zoeken op biernaam, stijl, brouwerij, etc.
+* **Detaillering van het bier zelf:**
+    * prijzen
+    * een beschrijving.
+
+**Should Have (Belangrijk, maar niet cruciaal):**
+
+* **Persoonlijke Lijsten:**
+    * Wishlist (toekomstige bieren).
+    * Opgeslagen bieren (favorieten).
+* **Gebruikersinteractie:**
+    * Beoordelingen en ratings.
+
+**Nice to Have (Wenselijk, maar kan later toegevoegd worden):**
+
+* **Sociale Functies:**
+    * Vriendenpagina (bierkeuzes delen).
+* **Extra Informatie:**
+    * Beschikbaarheid bieren (locaties).
+    * Matching borrelplank / snacks bij bier soort.
+    * out of the box filters (visuals)
+* **Visuele Verrijking:**
+    * Animaties.
+    * Populaire bieren.
