@@ -3,40 +3,22 @@ wensen en behoeften van gebruikers.
 
 
 [umass.edu](umass.edu) Demographics of Craft Beer : Department of Economics : UMass ...
-
 [thebrewermagazine.com](thebrewermagazine.com) New Research Reveals Current Beer Consumption Rates Influenced Mostly By History of Personal Choice - - The Brewer Magazine
-
 [craftbrewingbusiness.com](craftbrewingbusiness.com) Understand the age and changing demographics of craft beer drinkers (then market properly)
-
 [braumagazin.de](braumagazin.de) The Omnibibulous Nature of American Craft Beer Drinkers | - brau!magazin
-
-
-
 [emulent.com](emulent.com)
-
 [imarcgroup.com](imarcgroup.com) Craft Beer Market Size, Share, Trends and Report, 2033
-
 [reddit.com](reddit.com)Netherlands Drinking Age - Reddit
-
 [fodors.com](fodors.com) Drinking age in The Netherlands - Fodor's Travel Talk Forums
-
 [thesis.eur.nl](thesis.eur.nl) Do Dutch youngsters embrace the Craft Beer Revolution? - Erasmus University Thesis Repository
-
 [nederlandsebrouwers.nl](nederlandsebrouwers.nl) Nationaal Bieronderzoek 2019 - Nederlandse Brouwers 
 & NATIONAAL BIERONDERZOEK 2022 - Nederlandse Brouwers
-
 [biernet.nl](biernet.nl) Bieronderzoek 2024: minder bier gedronken in Nederland - Biernet.nl
-
 [nederlandsebrouwers.nl](nederlandsebrouwers.nl) Speciaal bier in 2024 - Nederlandse Brouwers
-
 [ecampusontario.pressbooks.pub](ecampusontario.pressbooks.pub) Amstel – Beer Through the Ages - eCampusOntario Pressbooks
-
 [theheinekencompany.com](theheinekencompany.com) 2023 Heineken NV Annual Report
-
 [duvelmoortgat.com](duvelmoortgat.com) Duvel Moortgat
-
 [nber.org](nber.org) Millennials and the Take-Off of Craft Brands: Preference Formation in the U.S. Beer Industry
-
 
 ## Onderzoek naar de gemiddelde leeftijd van speciaalbier drinkers.
 Ik heb verschillende rapporten laten analyseren en hieruit conclusies laten trekken.
