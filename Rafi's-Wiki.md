@@ -68,3 +68,5 @@ Als je je profiel pagina in ging stond er nu nog "gebruikersnaam" terwijl hier d
 Heb geprobeerd plaatjes toe te voegen, zodat we niet de hele tijd hetzelfde plaatje zien. Dit is mij alleen helaas niet gelukt. Onze api heeft standaard geen plaatjes, dus die moeten we zelf toevoegen. Dit werkt alleen helaas niet. Het is vast wel mogelijk, maar toch lukt het ons niet.
 ## Bier opslaan
 Ik ben bezig geweest met ervoor kunnen zorgen dat de gebruiker biertjes kan opslaan.
+<img width="380" alt="Scherm­afbeelding 2025-04-03 om 14 34 20" src="https://github.com/user-attachments/assets/66410d4f-b584-474b-8e71-61d30418c3b6" />
+
