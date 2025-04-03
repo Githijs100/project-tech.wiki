@@ -81,3 +81,9 @@ Heb geprobeerd plaatjes toe te voegen, zodat we niet de hele tijd hetzelfde plaa
 Ik ben bezig geweest met ervoor kunnen zorgen dat de gebruiker biertjes kan opslaan.
 <img width="380" alt="Scherm­afbeelding 2025-04-03 om 14 34 20" src="https://github.com/user-attachments/assets/66410d4f-b584-474b-8e71-61d30418c3b6" />
 
+## Quiz
+Ik ben met de quiz bezig geweest met de plaatjes.
+Hoe ik dit heb gedaan is in de json files de "image" toe te voegen.
+<img width="415" alt="Scherm­afbeelding 2025-04-03 om 23 04 32" src="https://github.com/user-attachments/assets/35af6337-f568-46e6-a9bd-a881f98a56dc" />
+
+
