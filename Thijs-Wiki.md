@@ -46,8 +46,6 @@ Bij sommige vragen worden de antwoordopties statisch gedefinieerd, zoals het lan
 
 ### Stap 3: Gebruikerskeuzes opslaan en filteren
 Elke keer dat een gebruiker een antwoord selecteert, wordt hun keuze opgeslagen in het object userChoices, en de quiz gaat automatisch naar de volgende vraag. Nadat de gebruiker alle vragen heeft beantwoord, begint het filterproces. 
-![image](https://github.com/user-attachments/assets/d87fd220-c866-485d-93a9-942ff9813551)
-
 
 Het filteren van bieren gebeurt op basis van de ingevulde voorkeuren:
 
