@@ -2,80 +2,59 @@ Voert een diepgaand en uitgebreid onderzoek uit, inclusief kwalitatieveen kwanti
 wensen en behoeften van gebruikers.
 
 
-umass.edu
-Demographics of Craft Beer : Department of Economics : UMass ...
-Opent in een nieuw venster
+[umass.edu](umass.edu) Demographics of Craft Beer : Department of Economics : UMass ...
 
-thebrewermagazine.com
-New Research Reveals Current Beer Consumption Rates Influenced Mostly By History of Personal Choice - - The Brewer Magazine
-Opent in een nieuw venster
+[thebrewermagazine.com](thebrewermagazine.com)New Research Reveals Current Beer Consumption Rates Influenced Mostly By History of Personal Choice - - The Brewer Magazine
 
 craftbrewingbusiness.com
 Understand the age and changing demographics of craft beer drinkers (then market properly)
-Opent in een nieuw venster
 
 umass.edu
 www.umass.edu
-Opent in een nieuw venster
 
 braumagazin.de
 The Omnibibulous Nature of American Craft Beer Drinkers | - brau!magazin
-Opent in een nieuw venster
 
 emulent.com
 emulent.com
-Opent in een nieuw venster
 
 emulent.com
 The Guide To Digital Marketing For Craft Beer Brands - Emulent
-Opent in een nieuw venster
 
 imarcgroup.com
 Craft Beer Market Size, Share, Trends and Report, 2033
-Opent in een nieuw venster
 
 reddit.com
 Netherlands Drinking Age - Reddit
-Opent in een nieuw venster
 
 fodors.com
 Drinking age in The Netherlands - Fodor's Travel Talk Forums
-Opent in een nieuw venster
 
 thesis.eur.nl
 Do Dutch youngsters embrace the Craft Beer Revolution? - Erasmus University Thesis Repository
-Opent in een nieuw venster
 
 nederlandsebrouwers.nl
 Nationaal Bieronderzoek 2019 - Nederlandse Brouwers
-Opent in een nieuw venster
 
 nederlandsebrouwers.nl
 NATIONAAL BIERONDERZOEK 2022 - Nederlandse Brouwers
-Opent in een nieuw venster
 
 biernet.nl
 Bieronderzoek 2024: minder bier gedronken in Nederland - Biernet.nl
-Opent in een nieuw venster
 
 nederlandsebrouwers.nl
 Speciaal bier in 2024 - Nederlandse Brouwers
-Opent in een nieuw venster
 
 ecampusontario.pressbooks.pub
 Amstel – Beer Through the Ages - eCampusOntario Pressbooks
-Opent in een nieuw venster
 
 theheinekencompany.com
 2023 Heineken NV Annual Report
-Opent in een nieuw venster
 
 duvelmoortgat.com
 Duvel Moortgat
-Opent in een nieuw venster
 
 [nber.org](nber.org)Millennials and the Take-Off of Craft Brands: Preference Formation in the U.S. Beer Industry
-Opent in een nieuw venster
 
 
 ## Onderzoek naar de gemiddelde leeftijd van speciaalbier drinkers.
