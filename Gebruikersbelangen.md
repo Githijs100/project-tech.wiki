@@ -25,8 +25,7 @@ Job stories zijn een manier om gebruikersbehoeften te beschrijven met de nadruk 
 ### Conclusies
 Uit job stories kunnen we concluderen dat we tijdens het opzetten van de requirement list moeten letten op het feit dat de gebruikers een sterke behoefte hebben aan personalisatie door middel van filters op basis van alcoholpercentage, allergenen en type bier. De toevoeging van functies zoals het opslaan en beoordelen van bieren, samen met animaties, is relevant om de app fijner te maken voor de gebruiker.
 
-
-Zeker, laten we die requirementslist stroomlijnen en verbeteren voor duidelijkheid en bruikbaarheid. We kunnen de items groeperen op functionaliteit en ze wat specifieker maken.
+***
 
 # Requirements List
 
