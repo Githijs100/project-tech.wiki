@@ -1,6 +1,3 @@
-Voert een diepgaand en uitgebreid onderzoek uit, inclusief kwalitatieveen kwantitatieve methoden, en biedt een gedetailleerd rapport met alle
-wensen en behoeften van gebruikers.
-
 # Kwalitatitief & kwantitatief onderzoek
 Voor ons project leek het ons overbodig om enquetes etc op te stellen, omdat er heel veel bestaande onderzoeken zijn die gratis beschikbaar zijn. Zo heeft eenn student bijvoorbeeld zijn thesis gedaan over; **Do Dutch youngsters embrace the Craft Beer Revolution?** wat zeer relevant is voor ons project. Deze en andere bronnen trek ik hierbeneden conclusies uit.
 
@@ -45,8 +42,12 @@ Choice - - The Brewer Magazine
 [nber.org](nber.org) Millennials and the Take-Off of Craft Brands: Preference Formation in the U.S. Beer Industry
 </sup>
 
+
+De bronnen die ik hierboven heb genoteerd, zijn passend omdat ze direct relevant zijn voor de vraag naar de gemiddelde leeftijd van speciaalbierdrinkers in Nederland en de bredere context van speciaalbierconsumptie. 
+
 ## Getrokken conclusie (uit onderstaande bronnen)
-Hoewel de beschikbare onderzoeksgegevens geen exacte gemiddelde leeftijd voor speciaalbierdrinkers in Nederland verschaffen, wijst de analyse consistent op een significante groep jonge volwassen consumenten (18-30 jaar), met name voor alcoholarme speciaalbieren. Daarnaast is er een opmerkelijke consumptie van speciaalbier onder oudere volwassenen (65 jaar en ouder), wat suggereert dat speciaalbier een brede aantrekkingskracht heeft over verschillende leeftijdscohorten in Nederland. Het ontbreken van specifieke data voor Amsterdam betekent dat de conclusies voornamelijk gebaseerd zijn op nationale trends. Deze bevindingen hebben implicaties voor brouwerijen, marketeers en retailers in de Nederlandse drankenindustrie. Brouwerijen kunnen overwegen hun productontwikkeling en marketinginspanningen af te stemmen op de verschillende voorkeuren van zowel jongere als oudere speciaalbierconsumenten. Retailers kunnen hun assortiment optimaliseren op basis van deze leeftijdsgerelateerde consumptiepatronen.
+Hoewel de beschikbare onderzoeksgegevens geen exacte gemiddelde leeftijd voor speciaalbierdrinkers in Nederland verschaffen, wijst de analyse consistent op een significante groep jonge volwassen consumenten (18-30 jaar), met name voor alcoholarme speciaalbieren. Daarnaast is er een opmerkelijke consumptie van speciaalbier onder oudere volwassenen (65 jaar en ouder), wat suggereert dat speciaalbier een brede aantrekkingskracht heeft over verschillende leeftijdscohorten in Nederland. Het ontbreken van specifieke data voor Amsterdam betekent dat de conclusies voornamelijk gebaseerd zijn op nationale trends. (De VS in het speciaal)
+
 ## Onderzoek naar de gemiddelde leeftijd van speciaalbier drinkers.
 Ik heb verschillende rapporten laten analyseren en hieruit conclusies laten trekken.
 
