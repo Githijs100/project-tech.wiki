@@ -106,6 +106,8 @@ Het enige nadeel van deze api is dat die geen plaatjes heeft.
 ## Profiel
 Als je je profiel pagina in ging stond er nu nog "gebruikersnaam" terwijl hier de naam van de persoon moet komen te staan. Als je je registreerd komt je naam in de database te staan en kan je dit simpel eruit halen.
 
+<img width="461" alt="Scherm­afbeelding 2025-04-03 om 23 20 37" src="https://github.com/user-attachments/assets/6474a03b-4228-4d62-890b-3c0faa403aaa" />
+
 # Week 8
 ## API alweer fixen
 Er was ergens wat fout gegaan bij een merge, waardoor de code van de api er helemaal uit was. Het was gelukkig wel alleen fout in de main en niet de de branch waar ik het in had gemaakt. Alleen elke keer dat ik hem ging uittesten, kon die weer geen data ophalen. Na lang zoeken had ik eindelijk de fout gevonden. De fout zat uiteindelijk in een van de eerste regels in de server.js. Er stond 'const fetch = require("node-fetch"). Dit is een npm die we helemaal niet hebben en ook niet nodig is, aangezien in ingebouwd in het systeem zit. Door die regel te verwijderen werkte alles weer.
