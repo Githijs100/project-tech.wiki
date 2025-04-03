@@ -27,6 +27,7 @@ Het begon gewoon met een simpele server.
 
 ## Node modules geinstaleerd
 <img width="333" alt="Scherm­afbeelding 2025-04-03 om 23 07 12" src="https://github.com/user-attachments/assets/d9e4e930-55dc-405b-b298-be6d6c0d6bb5" />
+
 Hierin staan alle geinstalleerde npm's
 
 # Week 5
