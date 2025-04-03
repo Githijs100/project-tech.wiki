@@ -64,6 +64,14 @@ Als de filtering meerdere bieren oplevert, wordt er willekeurig één bier gekoz
 
 Mocht er geen bier gevonden worden dat aan alle voorkeuren voldoet, dan krijgt de gebruiker een melding met de suggestie om andere keuzes te proberen: "Geen passende bieren gevonden. Probeer andere keuzes!"
 
+# JSON naar quizopties
+
+Voor de vragen van de quiz wilde we per vraag een aantal opties laten zien die vanuit het JSON bestand kwamen, zoals: Het land van afkomst van het biertje, een sterk biertje (>7%) of een mild biertje (<7%) en welke categorie bier. Om het wat dynamischer te maken hadden we bedacht dat de gebruiker als eerste vraag kreeg: "welk soort eten heb je zin in?" Waarna er een aantal opties verschijnen met allerlei soorten eten, dit zorgt ervoor dat de gebruiker een biertje krijgt toegewezen die bij dat gerecht past. Wanneer de gebruiker een biertje kiest die niet gelinkt is met het eten dat is gekozen, dan krijgt de gebruiker als resultaat: "Geen passende bieren gevonden. Probeer andere keuzes!". 
+
+De code om per vraag opties uit de API aan te roepen ziet er als volgt uit: 
+![image](https://github.com/user-attachments/assets/bc801251-8419-4f7c-9c59-3ef6b35ce028)
+
+
 # JSON naar MongoDB
 
 In eerste instantie wilde ik het JSON bestand naar MongoDB importeren door het volgende te doen:
