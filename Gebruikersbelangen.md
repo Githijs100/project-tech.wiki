@@ -22,31 +22,45 @@ Job stories zijn een manier om gebruikersbehoeften te beschrijven met de nadruk 
 * **Wanneer** ik mijn opgeslagen bieren wil bekijken, **wil ik** een overzichtspagina hebben, **zodat** ik ze snel terugvind.
 * **Wanneer** ik wil weten welke bieren populair zijn, **wil ik** een lijst van populaire bieren zien, **zodat** ik de trends kan volgen.
 
-**Belangrijke observaties:**
-
-* De herhaling van "wanneer ik de app gebruik" is weggehaald en vervangen met de actie die de klant uitoefent.
-* Er is gelet op het gebruik van het woord "wil" en "zodat", deze geven duidelijk de functie en het gewenste resultaat weer.
-* De focus ligt op wat de klant wil bereiken.
-
-Door deze job stories op deze manier op te schrijven wordt het makkelijker om de behoeftes van de klant te vertalen naar concrete acties.
+### Conclusies
+Uit job stories kunnen we concluderen dat we tijdens het opzetten van de requirement list moeten letten op het feit dat de gebruikers een sterke behoefte hebben aan personalisatie door middel van filters op basis van alcoholpercentage, allergenen en type bier. De toevoeging van functies zoals het opslaan en beoordelen van bieren, samen met animaties, is relevant om de app fijner te maken voor de gebruiker.
 
 
-# 🚀 Requirementslist
-🔹 Belangrijke feature 1: Account aanmaken
-🔹 Belangrijke feature 2: Filters
-🔹 Belangrijke feature 3: Beschikbaarheid bieren (waar te vinden)
-🔹 Belangrijke feature 4: Wishlist
-🔹 Belangrijke feature 5: Rating
-🔹 Belangrijke feature 6: Zoekfunctie
-🔹 Belangrijke feature 7: Rangebalk (voor aantal % bijvoorbeeld)
-🔹 Belangrijke feature 8: Vriendenpagina
-🔹 Belangrijke feature 9: Opgeslagen bieren
-🔹 Belangrijke feature 10: Populaire bieren
-🔹 Belangrijke feature 11: Matching borrelplank / snacks bij soort bier
-🔹 Belangrijke feature 12: Algergieën
-🔹 Belangrijke feature 13: Animaties
-🔹 Belangrijke feature 14: Out of the box filters (Is de fles mooi/logo/plaatje op de fles)
-🔹 Belangrijke feature 15: Prijzen
+Zeker, laten we die requirementslist stroomlijnen en verbeteren voor duidelijkheid en bruikbaarheid. We kunnen de items groeperen op functionaliteit en ze wat specifieker maken.
+
+# Requirements List
+
+**1. Gebruikersaccount & Personalisatie:**
+
+* **Accountcreatie:** Mogelijkheid voor gebruikers om een account aan te maken en te beheren.
+* **Profielinstellingen:** Opslaan van persoonlijke voorkeuren zoals allergenen, smaakprofielen, en favoriete bierstijlen.
+* **Opgeslagen Bieren (Bibliotheek/Favorieten):** Gebruikers kunnen bieren opslaan om ze later gemakkelijk terug te vinden.
+* **Wishlist:** Mogelijkheid om toekomstige bieren op een lijst te zetten.
+* **Beoordelingen en Ratings:** Gebruikers kunnen bieren beoordelen en recensies achterlaten.
+* **Geschiedenis:** een terug te vinden geschiedenis van de door de klant gebruikte bieren.
+
+**2. Bier Ontdekken & Zoeken:**
+
+* **Geavanceerde Zoekfunctie:** Zoeken op biernaam, brouwerij, stijl, ingrediënten, etc.
+* **Filters:**
+    * Alcoholpercentage (met een rangebalk).
+    * Allergenen.
+    * Stijl (IPA, Lager, Stout, etc.).
+    * Smaakprofielen (bitter, zoet, fruitig, etc.).
+    * Beschikbaarheid (locaties waar het bier te koop is).
+    * prijs.
+    * "Out of the box" filters (visuele kenmerken van de fles).
+* **Populaire Bieren & Trends:** Overzicht van populaire en trending bieren.
+* **Bieraanbevelingen:** Persoonlijke aanbevelingen op basis van gebruikersvoorkeuren.
+
+**3. Sociale & Interactieve Functies:**
+
+* **Vriendenpagina & Sociaal Delen:** Gebruikers kunnen vrienden toevoegen en hun bierkeuzes bekijken.
+* **Animaties & Visuele Elementen:** Om de gebruikerservaring te verbeteren.
+* **Matching & Aanbevelingen:**
+    * Bijpassende borrelplanken/snacks bij bierstijlen.
+
+
 
 # MoSCoW
 
