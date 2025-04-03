@@ -66,5 +66,23 @@ Mocht er geen bier gevonden worden dat aan alle voorkeuren voldoet, dan krijgt d
 
 # JSON naar MongoDB
 
+In eerste instantie wilde ik het JSON bestand naar MongoDB importeren door het volgende te doen:
+![image](https://github.com/user-attachments/assets/df996001-9d42-47cd-9457-05492fbc85da)
+
+Uiteindelijk bleek er een veel makkelijkere optie te zijn: Namelijk het kopieëren van het json bestand, een nieuwe database aanmaken in MongoDB en vervolgens het json bestand plakken in een nieuw document.
+
+## Bieren opslaan
+
+Nadat de gebruiker een biertje krijgt aanbevolen is de bedoeling dat hij deze kan opslaan, het biertje wordt toegevoegd aan het account van de gebruiker via de database op MongoDB en het biertje teruggevonden kan worden bij zijn profiel. 
+
+
+De code om het biertje op te slaan ziet er als volgt uit:
+![image](https://github.com/user-attachments/assets/6e833f92-66cd-4a50-81f6-292a9a180ce3)
+
+In eerste instantie moet de gebruiker ingelogd zijn om een biertje op te slaan.
+
+Wanneer de gebruiker is ingelogd en een biertje opslaat krijgt hij de pop-up: "Biertje opgeslagen in favorieten!". Het biertje is nu te zien in de database maar staat nog als 'undifined' genoteerd, omdat het ID van het biertje niet werd herkent. 
+
+
 
 
