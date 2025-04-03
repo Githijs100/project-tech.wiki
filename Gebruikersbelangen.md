@@ -2,6 +2,89 @@ Voert een diepgaand en uitgebreid onderzoek uit, inclusief kwalitatieveen kwanti
 wensen en behoeften van gebruikers.
 
 
+umass.edu
+Demographics of Craft Beer : Department of Economics : UMass ...
+Opent in een nieuw venster
+
+thebrewermagazine.com
+New Research Reveals Current Beer Consumption Rates Influenced Mostly By History of Personal Choice - - The Brewer Magazine
+Opent in een nieuw venster
+
+craftbrewingbusiness.com
+Understand the age and changing demographics of craft beer drinkers (then market properly)
+Opent in een nieuw venster
+
+umass.edu
+www.umass.edu
+Opent in een nieuw venster
+
+braumagazin.de
+The Omnibibulous Nature of American Craft Beer Drinkers | - brau!magazin
+Opent in een nieuw venster
+
+emulent.com
+emulent.com
+Opent in een nieuw venster
+
+emulent.com
+The Guide To Digital Marketing For Craft Beer Brands - Emulent
+Opent in een nieuw venster
+
+imarcgroup.com
+Craft Beer Market Size, Share, Trends and Report, 2033
+Opent in een nieuw venster
+
+reddit.com
+Netherlands Drinking Age - Reddit
+Opent in een nieuw venster
+
+fodors.com
+Drinking age in The Netherlands - Fodor's Travel Talk Forums
+Opent in een nieuw venster
+
+thesis.eur.nl
+Do Dutch youngsters embrace the Craft Beer Revolution? - Erasmus University Thesis Repository
+Opent in een nieuw venster
+
+nederlandsebrouwers.nl
+Nationaal Bieronderzoek 2019 - Nederlandse Brouwers
+Opent in een nieuw venster
+
+nederlandsebrouwers.nl
+NATIONAAL BIERONDERZOEK 2022 - Nederlandse Brouwers
+Opent in een nieuw venster
+
+biernet.nl
+Bieronderzoek 2024: minder bier gedronken in Nederland - Biernet.nl
+Opent in een nieuw venster
+
+nederlandsebrouwers.nl
+Speciaal bier in 2024 - Nederlandse Brouwers
+Opent in een nieuw venster
+
+ecampusontario.pressbooks.pub
+Amstel – Beer Through the Ages - eCampusOntario Pressbooks
+Opent in een nieuw venster
+
+theheinekencompany.com
+2023 Heineken NV Annual Report
+Opent in een nieuw venster
+
+duvelmoortgat.com
+Duvel Moortgat
+Opent in een nieuw venster
+
+[nber.org](nber.org)Millennials and the Take-Off of Craft Brands: Preference Formation in the U.S. Beer Industry
+Opent in een nieuw venster
+
+
+## Onderzoek naar de gemiddelde leeftijd van speciaalbier drinkers.
+Ik heb verschillende rapporten laten analyseren en hieruit conclusies laten trekken.
+
+Uit de resultaten blijkt dat de groep van 25 tot 34-jarigen een aanzienlijk deel van de speciaalbierdrinkers in de Verenigde Staten uitmaakt. Daarnaast is er een vrij gelijkmatige verdeling over de leeftijdscategorieën van 25 tot 54 jaar.
+
+Een recent rapport uit 2024 geeft aan dat wereldwijd de leeftijdsgroep van 21 tot 35 jaar de grootste marktaandeel heeft in de speciaalbierconsumptie, gevolgd door de groep van 40 tot 54 jaar. Dit benadrukt het belang van jongere volwassenen in de speciaalbier markt.
+
 # Jobstories
 Job stories zijn een manier om gebruikersbehoeften te beschrijven met de nadruk op de situatie, motivatie en het gewenste resultaat van de gebruiker. Dit is onze eerste stap naar het definiëren van de gebruikersbehoeften. Per persoon hebben we 5 vragen geformuleerd, dus in totaal zijn het 15 job-stories
 
