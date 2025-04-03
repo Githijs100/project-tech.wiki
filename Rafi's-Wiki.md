@@ -36,6 +36,11 @@ Hierin staan alle geinstalleerde npm's
 ## Env bestand aanmaken
 <img width="943" alt="Scherm­afbeelding 2025-04-03 om 23 00 11" src="https://github.com/user-attachments/assets/2181a3f4-b32e-4907-b079-76c0874d7374" />
 
+## Resultaten pagina
+Bij het maken van deze pagina ging in het begin heel veel fout. Uiteindelijk lukte het gelukkig wel.
+
+<img width="709" alt="Scherm­afbeelding 2025-04-03 om 23 19 15" src="https://github.com/user-attachments/assets/1a780f29-719b-45ba-a5db-ce09fb4862c2" />
+
 # Week 6
 ## API verwerken in de app
 Ik ben deze week vol aan de slag gegaan met de api. Dit bleek uiteindelijk nog best wel een uitdaging te zijn. Ik heb er voor gezorgd dat de zoekbalk interactief werd. Nu als je daar een biertje in opzoekt zou je op het scherm dat biertje moeten zien verschijnen. Dat doet die alleen nog niet. Ik weet wel dat die het doet, want hij laat in de terminal wel alle gegevens zien, alleen niet op het frond-end vlak.
@@ -95,9 +100,6 @@ features:""
 
 
 Het enige nadeel van deze api is dat die geen plaatjes heeft.
-
-## Feedback
-Er was voor deze week niet heel veel feedback. We hadden als 
 
 
 # Week 7
