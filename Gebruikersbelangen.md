@@ -3,7 +3,7 @@ wensen en behoeften van gebruikers.
 
 
 # Jobstories
-Job stories zijn een manier om gebruikersbehoeften te beschrijven met de nadruk op de situatie, motivatie en het gewenste resultaat van de gebruiker. Dit is onze eerste stap naar het definiëren van de gebruikersbehoeften. Per persoon hebben we 5 vragen geformuleerd
+Job stories zijn een manier om gebruikersbehoeften te beschrijven met de nadruk op de situatie, motivatie en het gewenste resultaat van de gebruiker. Dit is onze eerste stap naar het definiëren van de gebruikersbehoeften. Per persoon hebben we 5 vragen geformuleerd, dus in totaal zijn het 15 job-stories
 
 
 * **Wanneer** ik een biertje bekijk, **wil ik** suggesties voor bijpassende artikelen zien, **zodat** ik de smaken kan combineren.
@@ -60,6 +60,7 @@ Uit job stories kunnen we concluderen dat we tijdens het opzetten van de require
     * Bijpassende borrelplanken/snacks bij bierstijlen.
 
 ***
+Om te bepalen waar we onze prioriteiten moeten leggen hebben we een MOSCOW opgesteld. Dit sorteert de behoeftes van belangrijk naar minder.
 
 # MoSCoW-lijst
 
