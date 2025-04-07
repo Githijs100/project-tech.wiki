@@ -11,6 +11,9 @@ Optie 2
 # Me-Fi
 ![image](https://github.com/user-attachments/assets/e840d531-6b58-4290-bd14-eb90b94a85bc)
 
+Hi-Fi schermschetsen
+![image](https://github.com/user-attachments/assets/df040cb4-3a04-4187-ab97-8d68433d1c9b)
+
 # Iteraties voor Hi-Fi design
 ## Font
 ![image](https://github.com/user-attachments/assets/23ba1f2a-9ab5-426e-94e2-98f18d69673b)
@@ -20,8 +23,6 @@ Optie 2
 ![image](https://github.com/user-attachments/assets/56de5ee5-6602-44d1-b8fa-1768726d8aaa)
 ## Background-color
 ![image](https://github.com/user-attachments/assets/28270c20-c64a-4e0a-a4ae-5dc002f0508f)
-Hi-Fi schermschetsen
-![image](https://github.com/user-attachments/assets/df040cb4-3a04-4187-ab97-8d68433d1c9b)
 
 
 Nieuwe stijlblad
