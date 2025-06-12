@@ -168,3 +168,7 @@ Duidelijke knoppen in contrasterende kleuren (bijv. geel voor inloggen, rood voo
 ## Hoe gaan we ons prototype evalueren
 We gaan onze app door andere laten testen
 ## Hoe gaan we de resultaten vastleggen
+
+# Planning herkansing
+![image](https://github.com/user-attachments/assets/d5fad9e0-e97f-443a-8f57-109ce19bc388)
+
