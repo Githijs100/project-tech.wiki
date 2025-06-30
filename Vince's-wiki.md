@@ -218,5 +218,32 @@ Er werd mij gevraagd of ik een werkende bookmark functie kon maken, maar dit kan
 * -registratie stylen
 
 
+# Herkansing
+We hebben in Trello een taakverdeling gemaakt en besproken wie welke taken op zich zou nemen. De lijn tussen front-end en back-end is zeer dun bij dit project, dus besloot ik mij niet tegen te houden wanneer ik geen progressie kon boeken zonder aan de back-end bezig te zijn. 
+
+## Mijn taken
+Ik zet eerst alle taken op een rijtje en zal ze daarna taak voor taak behandelen.
+* Github repo opschonen: node_modules en .env eruit
+* Linter toevoegen en initialiseren
+* Login & registratie stylen in overeenstemming met stijlgids
+* profielpagina: data van gebruiker moet uit database komen (bijv. favoriete bieren)
+* feed pagina: bieren uit API of database doorgeven aan view en tonen
+
+### Github repo opschonen
+Ik heb gezorgd dat node modules en .env niet meer worden weergeven op de Github repo. Dit koste heel veel moeite omdat het er eerst op leek dat ik via een externe tool de geschiedenis van Github moest bewerken. Uiteindelijk bleek het simpel op te lossen door de files te untracken en vervolgens lokaal aan te maken. Nu zal de gitignore het negeren.
+
+### Linter (EsLinter)
+Dmv de terminal heb ik de linter ge initialiseert. Ik heb de keuze gemaakt de aangeraden instellingen te laten hoe ze zijn, om te voorkomen dat we industriestandaarden niet nagaan.  Met het commando npm run lint heb ik errors nagelopen en deze gefixt/overbodige code verwijderd.
+
+* Login & registratie stylen in overeenstemming met stijlgids
+Ik heb de login stylen simpel gehouden, maar overeen laten komen met de rest van de site.
+
+![image](https://github.com/user-attachments/assets/219c7ffb-0d7a-4815-b28d-725479002e8c)
+![image](https://github.com/user-attachments/assets/43557bdf-13ae-4167-87ac-8dcb19a3a159)
+
+
+
+
+
 
 
