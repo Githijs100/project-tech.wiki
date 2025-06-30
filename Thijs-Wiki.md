@@ -120,6 +120,7 @@ Ook heb ik de site beter beveiligd door SSL toe te voegen, dit zorgt ervoor dat 
 ![image](https://github.com/user-attachments/assets/04d4bc23-6ea7-49a0-8c34-a33857c175e0)
 
 Ik heb een key en certificatie laten schrijven om de URL werkend te krijgen, deze roep ik op in de server.js als volgt:
+
 ![image](https://github.com/user-attachments/assets/a7fb11ad-b6ed-48a9-9367-660a1f8bdf9a)
 
 
