@@ -113,6 +113,16 @@ Zo ziet dat er in de server.js uit:
 
 ![image](https://github.com/user-attachments/assets/09fde672-3505-4c1c-9a29-a2a3a5b37648)
 
+# SSL
+
+Ook heb ik de site beter beveiligd door SSL toe te voegen, dit zorgt ervoor dat de gegevens die de gebruiker invult op een website — zoals wachtwoorden, creditcardgegevens of persoonlijke info — niet zomaar kunnen worden onderschept door bijvoorbeeld hackers terwijl ze over het internet worden verzonden.
+
+![image](https://github.com/user-attachments/assets/04d4bc23-6ea7-49a0-8c34-a33857c175e0)
+
+Ik heb een key en certificatie laten schrijven om de URL werkend te krijgen, deze roep ik op in de server.js als volgt:
+![image](https://github.com/user-attachments/assets/a7fb11ad-b6ed-48a9-9367-660a1f8bdf9a)
+
+
 
 
 
