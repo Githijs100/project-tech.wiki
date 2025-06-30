@@ -124,3 +124,13 @@ Hoe ik dit heb gedaan is in de json files de "image" toe te voegen.
 <img width="415" alt="Scherm­afbeelding 2025-04-03 om 23 04 32" src="https://github.com/user-attachments/assets/35af6337-f568-46e6-a9bd-a881f98a56dc" />
 
 
+
+
+# Herkansing
+## Quiz
+Ook al was mijn expertise bij dit project meer gefocust op de back-end, heb ik toch ook een beetje front-end gedaan. Ik heb er bij de quiz voor gezorgd dat er er was duidelijker uit ziet en wat meer in de huisstijl is. 
+<img width="372" alt="Scherm­afbeelding 2025-06-30 om 22 42 40" src="https://github.com/user-attachments/assets/1f1c6fdc-c8d1-4edd-aa0c-3fd115555d53" />
+
+## Readme
+Voor de herkansing was onze readme nog niet volledig. Ik heb er nu voor gezorgd dat alles wat er in de readme hoort er nu ook in staat.
+<img width="1178" alt="Scherm­afbeelding 2025-06-30 om 22 44 39" src="https://github.com/user-attachments/assets/cd5c501e-930e-422b-ac5e-f2b69f9868e8" />
