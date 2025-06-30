@@ -91,6 +91,12 @@ In eerste instantie moet de gebruiker ingelogd zijn om een biertje op te slaan.
 
 Wanneer de gebruiker is ingelogd en een biertje opslaat krijgt hij de pop-up: "Biertje opgeslagen in favorieten!". Het biertje is nu te zien in de database maar staat nog als 'undifined' genoteerd, omdat het ID van het biertje niet werd herkent. 
 
+# Weergave van error states verbeteren
+
+Wanneer de gebruiker verkeerde inloggegevens invoert - krijgt hij een pop-up in de browser te zien die aangeeft dat er iets fout is gegaan bij het inloggen.
+
+![image](https://github.com/user-attachments/assets/e7094545-af72-4aa8-8143-c346d8af67e3)
+
 
 
 
