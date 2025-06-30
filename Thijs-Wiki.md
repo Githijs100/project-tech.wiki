@@ -97,6 +97,13 @@ Wanneer de gebruiker verkeerde inloggegevens invoert - krijgt hij een pop-up in 
 
 ![image](https://github.com/user-attachments/assets/cff6946a-1a9b-49fb-90ce-683b8d698cef)
 
+Ik heb dit gedaan door in de server.js een foutmelding toe te voegen, om deze foutmelding te tonen aan de gebruiker heb ik de foutmelding in de HTML verwerkt.
+
+![image](https://github.com/user-attachments/assets/cf277902-fae6-467f-9e0d-65ed10d0887a)
+![image](https://github.com/user-attachments/assets/79c7afd5-fe2b-4fe5-99a5-a064b605a6e6)
+
+
+
 
 
 
