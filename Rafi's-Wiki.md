@@ -130,6 +130,7 @@ Hoe ik dit heb gedaan is in de json files de "image" toe te voegen.
 ## Quiz
 Ook al was mijn expertise bij dit project meer gefocust op de back-end, heb ik toch ook een beetje front-end gedaan. Ik heb er bij de quiz voor gezorgd dat er er was duidelijker uit ziet en wat meer in de huisstijl is. 
 <img width="372" alt="Scherm­afbeelding 2025-06-30 om 22 42 40" src="https://github.com/user-attachments/assets/1f1c6fdc-c8d1-4edd-aa0c-3fd115555d53" />
+<img width="370" alt="Scherm­afbeelding 2025-06-30 om 22 46 14" src="https://github.com/user-attachments/assets/09fa4d16-dc18-4746-8641-55a4d6a98d0c" />
 
 ## Readme
 Voor de herkansing was onze readme nog niet volledig. Ik heb er nu voor gezorgd dat alles wat er in de readme hoort er nu ook in staat.
