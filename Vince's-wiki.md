@@ -241,6 +241,14 @@ Ik heb de login stylen simpel gehouden, maar overeen laten komen met de rest van
 ![image](https://github.com/user-attachments/assets/219c7ffb-0d7a-4815-b28d-725479002e8c)
 ![image](https://github.com/user-attachments/assets/43557bdf-13ae-4167-87ac-8dcb19a3a159)
 
+### Profiel pagina
+Ik heb code gecreëerd die ervoor zorgt dat er een demo gebruiker aangemaakt wordt die in de database staat waarin een aantal waardes voor het profiel worden meegegeven. De reden waarom ik voor enigzins statische data heb gekozen is omdat ik graag wou laten zien hoe het product werkt, en aan wou tonen dat ik data dynamisch kon weergeven op basis van gegevens uit de database. Dat doel heb ik hiermee bereikt.
+Na het creëeren van de gebruiker haal ik met EJS de data uit MongoDB. Deze data (gekoppeld aan 1 van de demo gebruikers) wordt vervolgens weergeven op de profielpagina.
+
+### Feed pagina
+Ik heb ervoor gezorgd dat op de feed pagina een willekeurig biertje wordt laten zien met de relevante titel van het biertje er bij en gegevens van profielen die aangemaakt zijn in de database (de demogebruikers).
+
+
 
 
 
