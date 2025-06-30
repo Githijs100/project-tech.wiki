@@ -95,7 +95,7 @@ Wanneer de gebruiker is ingelogd en een biertje opslaat krijgt hij de pop-up: "B
 
 Wanneer de gebruiker verkeerde inloggegevens invoert - krijgt hij een pop-up in de browser te zien die aangeeft dat er iets fout is gegaan bij het inloggen.
 
-![image](https://github.com/user-attachments/assets/e7094545-af72-4aa8-8143-c346d8af67e3)
+![image](https://github.com/user-attachments/assets/cff6946a-1a9b-49fb-90ce-683b8d698cef)
 
 
 
